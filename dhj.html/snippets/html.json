@@ -1,0 +1,578 @@
+{
+  "div": {
+    "prefix": [
+      "div"
+    ],
+    "body": [
+      "<div>",
+      "\t$0",
+      "</div>"
+    ],
+    "description": "Generic block container / 通用块级容器"
+  },
+  "span": {
+    "prefix": [
+      "span"
+    ],
+    "body": [
+      "<span>$0</span>"
+    ],
+    "description": "Generic inline container / 通用行内容器"
+  },
+  "Paragraph": {
+    "prefix": [
+      "p"
+    ],
+    "body": [
+      "<p>$0</p>"
+    ],
+    "description": "Paragraph element / 段落元素"
+  },
+  "Heading 1": {
+    "prefix": [
+      "h1"
+    ],
+    "body": [
+      "<h1>$0</h1>"
+    ],
+    "description": "Level 1 heading / 一级标题"
+  },
+  "Heading 2": {
+    "prefix": [
+      "h2"
+    ],
+    "body": [
+      "<h2>$0</h2>"
+    ],
+    "description": "Level 2 heading / 二级标题"
+  },
+  "Heading 3": {
+    "prefix": [
+      "h3"
+    ],
+    "body": [
+      "<h3>$0</h3>"
+    ],
+    "description": "Level 3 heading / 三级标题"
+  },
+  "Heading 4": {
+    "prefix": [
+      "h4"
+    ],
+    "body": [
+      "<h4>$0</h4>"
+    ],
+    "description": "Level 4 heading / 四级标题"
+  },
+  "Heading 5": {
+    "prefix": [
+      "h5"
+    ],
+    "body": [
+      "<h5>$0</h5>"
+    ],
+    "description": "Level 5 heading / 五级标题"
+  },
+  "Heading 6": {
+    "prefix": [
+      "h6"
+    ],
+    "body": [
+      "<h6>$0</h6>"
+    ],
+    "description": "Level 6 heading / 六级标题"
+  },
+  "Strong": {
+    "prefix": [
+      "strong"
+    ],
+    "body": [
+      "<strong>$0</strong>"
+    ],
+    "description": "Strong importance text / 加粗强调文本"
+  },
+  "Emphasis": {
+    "prefix": [
+      "em"
+    ],
+    "body": [
+      "<em>$0</em>"
+    ],
+    "description": "Emphasized text / 语义强调斜体文本"
+  },
+  "Inline Code": {
+    "prefix": [
+      "code"
+    ],
+    "body": [
+      "<code>$0</code>"
+    ],
+    "description": "Inline code snippet / 行内代码"
+  },
+  "Preformatted Text": {
+    "prefix": [
+      "pre"
+    ],
+    "body": [
+      "<pre>$0</pre>"
+    ],
+    "description": "Preformatted text block / 预格式化文本块"
+  },
+  "Code Block": {
+    "prefix": [
+      "precode"
+    ],
+    "body": [
+      "<pre><code>$0</code></pre>"
+    ],
+    "description": "Preformatted code block / 多行代码块"
+  },
+  "Blockquote": {
+    "prefix": [
+      "blockquote",
+      "bq"
+    ],
+    "body": [
+      "<blockquote>",
+      "\t$0",
+      "</blockquote>"
+    ],
+    "description": "Extended quotation block / 引用文本块"
+  },
+  "Horizontal Rule": {
+    "prefix": [
+      "hr"
+    ],
+    "body": [
+      "<hr>$0"
+    ],
+    "description": "Thematic break line / 水平分割线"
+  },
+  "Line Break": {
+    "prefix": [
+      "br"
+    ],
+    "body": [
+      "<br>$0"
+    ],
+    "description": "Line break / 换行符"
+  },
+  "Unordered List": {
+    "prefix": [
+      "ul"
+    ],
+    "body": [
+      "<ul>",
+      "\t<li>$0</li>",
+      "</ul>"
+    ],
+    "description": "Unordered list / 无序列表"
+  },
+  "Ordered List": {
+    "prefix": [
+      "ol"
+    ],
+    "body": [
+      "<ol>",
+      "\t<li>$0</li>",
+      "</ol>"
+    ],
+    "description": "Ordered list / 有序列表"
+  },
+  "List Item": {
+    "prefix": [
+      "li"
+    ],
+    "body": [
+      "<li>$0</li>"
+    ],
+    "description": "List item / 列表项"
+  },
+  "Description List": {
+    "prefix": [
+      "dl"
+    ],
+    "body": [
+      "<dl>",
+      "\t<dt>${1:Term}</dt>",
+      "\t<dd>${2:Description}</dd>$0",
+      "</dl>"
+    ],
+    "description": "Description list / 定义列表"
+  },
+  "Table": {
+    "prefix": [
+      "table"
+    ],
+    "body": [
+      "<table>",
+      "\t<thead>",
+      "\t\t<tr>",
+      "\t\t\t<th>${1:Header}</th>",
+      "\t\t</tr>",
+      "\t</thead>",
+      "\t<tbody>",
+      "\t\t<tr>",
+      "\t\t\t<td>${2:Cell}</td>",
+      "\t\t</tr>",
+      "\t</tbody>",
+      "</table>$0"
+    ],
+    "description": "Table with thead and tbody / 含表头与表体的表格"
+  },
+  "Table Head": {
+    "prefix": [
+      "thead"
+    ],
+    "body": [
+      "<thead>",
+      "\t<tr>",
+      "\t\t<th>$0</th>",
+      "\t</tr>",
+      "</thead>"
+    ],
+    "description": "Table header group / 表头分组"
+  },
+  "Table Body": {
+    "prefix": [
+      "tbody"
+    ],
+    "body": [
+      "<tbody>",
+      "\t<tr>",
+      "\t\t<td>$0</td>",
+      "\t</tr>",
+      "</tbody>"
+    ],
+    "description": "Table body group / 表体分组"
+  },
+  "Table Row": {
+    "prefix": [
+      "tr"
+    ],
+    "body": [
+      "<tr>",
+      "\t<td>$0</td>",
+      "</tr>"
+    ],
+    "description": "Table row / 表格行"
+  },
+  "Table Header Cell": {
+    "prefix": [
+      "th"
+    ],
+    "body": [
+      "<th>$0</th>"
+    ],
+    "description": "Table header cell / 表头单元格"
+  },
+  "Table Data Cell": {
+    "prefix": [
+      "td"
+    ],
+    "body": [
+      "<td>$0</td>"
+    ],
+    "description": "Table data cell / 表格数据单元格"
+  },
+  "Header": {
+    "prefix": [
+      "header"
+    ],
+    "body": [
+      "<header>",
+      "\t$0",
+      "</header>"
+    ],
+    "description": "Introductory header section / 页眉或区块头部"
+  },
+  "Nav": {
+    "prefix": [
+      "nav"
+    ],
+    "body": [
+      "<nav>",
+      "\t$0",
+      "</nav>"
+    ],
+    "description": "Navigation links section / 导航栏"
+  },
+  "Main": {
+    "prefix": [
+      "main"
+    ],
+    "body": [
+      "<main>",
+      "\t$0",
+      "</main>"
+    ],
+    "description": "Dominant page content / 页面主体内容"
+  },
+  "Section": {
+    "prefix": [
+      "section"
+    ],
+    "body": [
+      "<section>",
+      "\t$0",
+      "</section>"
+    ],
+    "description": "Standalone thematic section / 独立内容区块"
+  },
+  "Article": {
+    "prefix": [
+      "article"
+    ],
+    "body": [
+      "<article>",
+      "\t$0",
+      "</article>"
+    ],
+    "description": "Self-contained composition / 文章或独立内容单元"
+  },
+  "Aside": {
+    "prefix": [
+      "aside"
+    ],
+    "body": [
+      "<aside>",
+      "\t$0",
+      "</aside>"
+    ],
+    "description": "Sidebar or tangential content / 侧边栏或附属内容"
+  },
+  "Footer": {
+    "prefix": [
+      "footer"
+    ],
+    "body": [
+      "<footer>",
+      "\t$0",
+      "</footer>"
+    ],
+    "description": "Footer section / 页脚"
+  },
+  "Figure": {
+    "prefix": [
+      "figure"
+    ],
+    "body": [
+      "<figure>",
+      "\t<img src=\"${1:image.jpg}\" alt=\"${2:description}\">",
+      "\t<figcaption>${3:Caption}</figcaption>",
+      "</figure>$0"
+    ],
+    "description": "Figure with image and caption / 带标题的插图容器"
+  },
+  "Details": {
+    "prefix": [
+      "details"
+    ],
+    "body": [
+      "<details>",
+      "\t<summary>${1:Summary}</summary>",
+      "\t$0",
+      "</details>"
+    ],
+    "description": "Collapsible disclosure widget / 可折叠详情组件"
+  },
+  "Dialog": {
+    "prefix": [
+      "dialog"
+    ],
+    "body": [
+      "<dialog${1: open}>",
+      "\t$0",
+      "</dialog>"
+    ],
+    "description": "Modal or dialog box / 原生对话框元素"
+  },
+  "Time": {
+    "prefix": [
+      "time"
+    ],
+    "body": [
+      "<time datetime=\"${1:2026-01-01}\">${2:${1:2026-01-01}}</time>$0"
+    ],
+    "description": "Machine-readable date/time / 语义化日期时间标签"
+  },
+  "Mark": {
+    "prefix": [
+      "mark"
+    ],
+    "body": [
+      "<mark>$0</mark>"
+    ],
+    "description": "Highlighted text / 高亮标记文本"
+  },
+  "Template": {
+    "prefix": [
+      "template"
+    ],
+    "body": [
+      "<template>",
+      "\t$0",
+      "</template>"
+    ],
+    "description": "HTML or Vue template container / HTML 或 Vue 模板容器"
+  },
+  "Slot": {
+    "prefix": [
+      "slot"
+    ],
+    "body": [
+      "<slot name=\"${1:default}\">$0</slot>"
+    ],
+    "description": "Web Component or Vue slot / 插槽占位元素"
+  },
+  "Label": {
+    "prefix": [
+      "label"
+    ],
+    "body": [
+      "<label for=\"${1:id}\">${2:Label}</label>$0"
+    ],
+    "description": "Form control label / 表单控件标签"
+  },
+  "Fieldset": {
+    "prefix": [
+      "fieldset"
+    ],
+    "body": [
+      "<fieldset>",
+      "\t<legend>${1:Legend}</legend>",
+      "\t$0",
+      "</fieldset>"
+    ],
+    "description": "Grouped form controls with legend / 带标题的表单字段分组"
+  },
+  "Textarea": {
+    "prefix": [
+      "textarea"
+    ],
+    "body": [
+      "<textarea name=\"${1:name}\" id=\"${2:${1:name}}\" rows=\"${3:4}\" cols=\"${4:50}\">${5}</textarea>$0"
+    ],
+    "description": "Multi-line text area / 多行文本域"
+  },
+  "Select": {
+    "prefix": [
+      "select"
+    ],
+    "body": [
+      "<select name=\"${1:name}\" id=\"${2:${1:name}}\">",
+      "\t<option value=\"${3:value}\">${4:Option}</option>$0",
+      "</select>"
+    ],
+    "description": "Drop-down select menu / 下拉选择框"
+  },
+  "Option": {
+    "prefix": [
+      "option"
+    ],
+    "body": [
+      "<option value=\"${1:value}\">${2:Option}</option>$0"
+    ],
+    "description": "Select option item / 下拉选项"
+  },
+  "Optgroup": {
+    "prefix": [
+      "optgroup"
+    ],
+    "body": [
+      "<optgroup label=\"${1:Group}\">",
+      "\t<option value=\"${2:value}\">${3:Option}</option>$0",
+      "</optgroup>"
+    ],
+    "description": "Option group inside select / 下拉选项分组"
+  },
+  "Datalist": {
+    "prefix": [
+      "datalist"
+    ],
+    "body": [
+      "<datalist id=\"${1:list}\">",
+      "\t<option value=\"${2:value}\">$0",
+      "</datalist>"
+    ],
+    "description": "Predefined options for input / 输入框自动补全数据列表"
+  },
+  "Progress": {
+    "prefix": [
+      "progress"
+    ],
+    "body": [
+      "<progress value=\"${1:50}\" max=\"${2:100}\">${1:50}%</progress>$0"
+    ],
+    "description": "Task completion progress bar / 进度条"
+  },
+  "Meter": {
+    "prefix": [
+      "meter"
+    ],
+    "body": [
+      "<meter value=\"${1:0.6}\" min=\"${2:0}\" max=\"${3:1}\">${4:60%}</meter>$0"
+    ],
+    "description": "Scalar measurement gauge / 度量值指示器"
+  },
+  "Video": {
+    "prefix": [
+      "video"
+    ],
+    "body": [
+      "<video src=\"${1:video.mp4}\" controls width=\"${2:640}\">",
+      "\t${3:Your browser does not support the video tag.}",
+      "</video>$0"
+    ],
+    "description": "Embedded video player / 视频播放器"
+  },
+  "Audio": {
+    "prefix": [
+      "audio"
+    ],
+    "body": [
+      "<audio src=\"${1:audio.mp3}\" controls>",
+      "\t${2:Your browser does not support the audio element.}",
+      "</audio>$0"
+    ],
+    "description": "Embedded audio player / 音频播放器"
+  },
+  "Source": {
+    "prefix": [
+      "source"
+    ],
+    "body": [
+      "<source src=\"${1:media}\" type=\"${2:video/mp4}\">$0"
+    ],
+    "description": "Media resource source / 媒体资源来源"
+  },
+  "Iframe": {
+    "prefix": [
+      "iframe"
+    ],
+    "body": [
+      "<iframe src=\"${1:https://}\" title=\"${2:Embedded content}\" width=\"${3:100%}\" height=\"${4:400}\" loading=\"lazy\"></iframe>$0"
+    ],
+    "description": "Inline frame / 内嵌框架"
+  },
+  "Canvas": {
+    "prefix": [
+      "canvas"
+    ],
+    "body": [
+      "<canvas id=\"${1:canvas}\" width=\"${2:600}\" height=\"${3:400}\">$0</canvas>"
+    ],
+    "description": "2D/WebGL drawing canvas / 画布元素"
+  },
+  "SVG": {
+    "prefix": [
+      "svg"
+    ],
+    "body": [
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 ${1:24} ${2:24}\" width=\"${3:24}\" height=\"${4:24}\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">",
+      "\t$0",
+      "</svg>"
+    ],
+    "description": "Inline SVG vector graphic / 内联 SVG 矢量图形"
+  }
+}

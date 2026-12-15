@@ -1,0 +1,17 @@
+{
+  "$schema": "https://winc.si/schema/plugin.schema.json",
+  "id": "dhj.html",
+  "name": "%plugin.name%",
+  "description": "%plugin.description%",
+  "version": "0.1.0",
+  "winc": ">=0.3.601",
+  "contributes": {
+    "snippets": [
+      { "language": "html", "path": "snippets/document.json" },
+      { "language": "html", "path": "snippets/emmet.json" },
+      { "language": "vue", "path": "snippets/emmet.json" },
+      { "language": "html", "path": "snippets/html.json" },
+      { "language": "vue", "path": "snippets/html.json" }
+    ]
+  }
+}

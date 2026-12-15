@@ -1,0 +1,215 @@
+{
+  "HTML5 boilerplate (!)": {
+    "prefix": [
+      "!",
+      "html:5",
+      "html5",
+      "doc"
+    ],
+    "body": [
+      "<!DOCTYPE html>",
+      "<html lang=\"zh-CN\">",
+      "<head>",
+      "\t<meta charset=\"UTF-8\">",
+      "\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+      "\t<title>${1:Document}</title>",
+      "</head>",
+      "<body>",
+      "\t$0",
+      "</body>",
+      "</html>"
+    ],
+    "description": "HTML5 document boilerplate / HTML5 标准文档骨架"
+  },
+  "Meta UTF-8": {
+    "prefix": [
+      "meta:utf"
+    ],
+    "body": [
+      "<meta charset=\"${1:UTF-8}\">$0"
+    ],
+    "description": "Character encoding meta tag / 文档字符编码声明"
+  },
+  "Meta Viewport": {
+    "prefix": [
+      "meta:vp",
+      "viewport"
+    ],
+    "body": [
+      "<meta name=\"viewport\" content=\"width=device-width, initial-scale=${1:1.0}\">$0"
+    ],
+    "description": "Responsive viewport meta tag / 移动端视口配置"
+  },
+  "Meta Description": {
+    "prefix": [
+      "meta:desc"
+    ],
+    "body": [
+      "<meta name=\"description\" content=\"${1:Page description}\">$0"
+    ],
+    "description": "Page description meta tag / 页面描述元信息"
+  },
+  "Meta Keywords": {
+    "prefix": [
+      "meta:kw"
+    ],
+    "body": [
+      "<meta name=\"keywords\" content=\"${1:keyword1, keyword2}\">$0"
+    ],
+    "description": "Page keywords meta tag / 页面关键词元信息"
+  },
+  "Meta X-UA-Compatible": {
+    "prefix": [
+      "meta:compat"
+    ],
+    "body": [
+      "<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">$0"
+    ],
+    "description": "IE compatibility meta tag / 浏览器兼容模式声明"
+  },
+  "Meta Open Graph": {
+    "prefix": [
+      "meta:og",
+      "og"
+    ],
+    "body": [
+      "<meta property=\"og:title\" content=\"${1:Title}\">",
+      "<meta property=\"og:description\" content=\"${2:Description}\">",
+      "<meta property=\"og:type\" content=\"${3:website}\">",
+      "<meta property=\"og:url\" content=\"${4:https://}\">",
+      "<meta property=\"og:image\" content=\"${5:https://}\">$0"
+    ],
+    "description": "Open Graph social sharing meta tags / 社交分享 Open Graph 元信息"
+  },
+  "Link": {
+    "prefix": [
+      "link"
+    ],
+    "body": [
+      "<link rel=\"${1:stylesheet}\" href=\"${2}\">$0"
+    ],
+    "description": "External resource link tag / 外部资源链接标签"
+  },
+  "Link CSS": {
+    "prefix": [
+      "link:css"
+    ],
+    "body": [
+      "<link rel=\"stylesheet\" href=\"${1:style.css}\">$0"
+    ],
+    "description": "External CSS stylesheet link / 引入外部 CSS 样式表"
+  },
+  "Link Favicon": {
+    "prefix": [
+      "link:favicon",
+      "favicon"
+    ],
+    "body": [
+      "<link rel=\"icon\" href=\"${1:favicon.ico}\" type=\"image/x-icon\">$0"
+    ],
+    "description": "Website favicon link / 引入网站图标"
+  },
+  "Link PNG Icon": {
+    "prefix": [
+      "link:icon"
+    ],
+    "body": [
+      "<link rel=\"icon\" type=\"image/png\" href=\"${1:favicon.png}\">$0"
+    ],
+    "description": "PNG icon link / 引入 PNG 格式图标"
+  },
+  "Link Apple Touch Icon": {
+    "prefix": [
+      "link:apple"
+    ],
+    "body": [
+      "<link rel=\"apple-touch-icon\" href=\"${1:apple-touch-icon.png}\">$0"
+    ],
+    "description": "iOS home screen icon link / 引入 iOS 主屏幕图标"
+  },
+  "Link Manifest": {
+    "prefix": [
+      "link:manifest"
+    ],
+    "body": [
+      "<link rel=\"manifest\" href=\"${1:manifest.json}\">$0"
+    ],
+    "description": "Web app manifest link / 引入 PWA 清单文件"
+  },
+  "Link Preload": {
+    "prefix": [
+      "link:preload"
+    ],
+    "body": [
+      "<link rel=\"preload\" href=\"${1:resource}\" as=\"${2|style,script,font,image|}\">$0"
+    ],
+    "description": "Preload critical resource / 预加载关键资源"
+  },
+  "Script Inline": {
+    "prefix": [
+      "script"
+    ],
+    "body": [
+      "<script>",
+      "\t$0",
+      "</script>"
+    ],
+    "description": "Inline JavaScript block / 内联 JavaScript 代码块"
+  },
+  "Script External": {
+    "prefix": [
+      "script:src"
+    ],
+    "body": [
+      "<script src=\"${1:app.js}\"></script>$0"
+    ],
+    "description": "External JavaScript file / 引入外部 JS 脚本"
+  },
+  "Script Module": {
+    "prefix": [
+      "script:module"
+    ],
+    "body": [
+      "<script type=\"module\" src=\"${1:main.js}\"></script>$0"
+    ],
+    "description": "ES Module script tag / 引入 ES Module 脚本"
+  },
+  "Script Defer": {
+    "prefix": [
+      "script:defer"
+    ],
+    "body": [
+      "<script defer src=\"${1:app.js}\"></script>$0"
+    ],
+    "description": "Deferred external script / 延迟加载外部 JS 脚本"
+  },
+  "Style Tag": {
+    "prefix": [
+      "style"
+    ],
+    "body": [
+      "<style>",
+      "\t$0",
+      "</style>"
+    ],
+    "description": "Inline CSS style block / 内联 CSS 样式块"
+  },
+  "Base URL": {
+    "prefix": [
+      "base"
+    ],
+    "body": [
+      "<base href=\"${1:/}\">$0"
+    ],
+    "description": "Base URL for relative links / 页面相对路径基准 URL"
+  },
+  "Noscript": {
+    "prefix": [
+      "noscript"
+    ],
+    "body": [
+      "<noscript>${1:Please enable JavaScript to continue.}</noscript>$0"
+    ],
+    "description": "Fallback content when scripts are disabled / 禁用脚本时的降级提示"
+  }
+}

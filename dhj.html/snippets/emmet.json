@@ -1,0 +1,379 @@
+{
+  "div.class": {
+    "prefix": [
+      ".",
+      "div.class"
+    ],
+    "body": [
+      "<div class=\"${1:class}\">$0</div>"
+    ],
+    "description": "div element with class / 带 class 的 div 元素"
+  },
+  "div#id": {
+    "prefix": [
+      "#",
+      "div#id"
+    ],
+    "body": [
+      "<div id=\"${1:id}\">$0</div>"
+    ],
+    "description": "div element with id / 带 id 的 div 元素"
+  },
+  "div#id.class": {
+    "prefix": [
+      "div#id.class"
+    ],
+    "body": [
+      "<div id=\"${1:id}\" class=\"${2:class}\">$0</div>"
+    ],
+    "description": "div element with id and class / 同时带 id 与 class 的 div 元素"
+  },
+  "span.class": {
+    "prefix": [
+      "span.class"
+    ],
+    "body": [
+      "<span class=\"${1:class}\">$0</span>"
+    ],
+    "description": "span element with class / 带 class 的 span 元素"
+  },
+  "p.class": {
+    "prefix": [
+      "p.class"
+    ],
+    "body": [
+      "<p class=\"${1:class}\">$0</p>"
+    ],
+    "description": "Paragraph with class / 带 class 的 p 段落元素"
+  },
+  "Anchor Link": {
+    "prefix": [
+      "a",
+      "a:link"
+    ],
+    "body": [
+      "<a href=\"${1:https://}\">${2:link}</a>$0"
+    ],
+    "description": "Hyperlink element / 超链接标签"
+  },
+  "Anchor Blank": {
+    "prefix": [
+      "a:blank"
+    ],
+    "body": [
+      "<a href=\"${1:https://}\" target=\"_blank\" rel=\"noopener noreferrer\">${2:link}</a>$0"
+    ],
+    "description": "External link opened safely in a new tab / 新标签页安全打开链接"
+  },
+  "Anchor Mailto": {
+    "prefix": [
+      "a:mail"
+    ],
+    "body": [
+      "<a href=\"mailto:${1:user@example.com}\">${2:${1:user@example.com}}</a>$0"
+    ],
+    "description": "Email link / 邮件链接"
+  },
+  "Anchor Tel": {
+    "prefix": [
+      "a:tel"
+    ],
+    "body": [
+      "<a href=\"tel:${1:+86}\">${2:${1:+86}}</a>$0"
+    ],
+    "description": "Telephone link / 电话拨号链接"
+  },
+  "Image": {
+    "prefix": [
+      "img"
+    ],
+    "body": [
+      "<img src=\"${1:image.jpg}\" alt=\"${2:description}\">$0"
+    ],
+    "description": "Image element / 图片标签"
+  },
+  "Image Lazy": {
+    "prefix": [
+      "img:lazy"
+    ],
+    "body": [
+      "<img src=\"${1:image.jpg}\" alt=\"${2:description}\" loading=\"lazy\">$0"
+    ],
+    "description": "Lazy-loaded image element / 懒加载图片标签"
+  },
+  "Picture": {
+    "prefix": [
+      "pic",
+      "picture"
+    ],
+    "body": [
+      "<picture>",
+      "\t<source srcset=\"${1:image.webp}\" type=\"image/webp\">",
+      "\t<img src=\"${2:image.jpg}\" alt=\"${3:description}\">",
+      "</picture>$0"
+    ],
+    "description": "Responsive picture element with fallback / 响应式 picture 图片容器"
+  },
+  "Form": {
+    "prefix": [
+      "form"
+    ],
+    "body": [
+      "<form action=\"${1}\" method=\"${2|post,get|}\">",
+      "\t$0",
+      "</form>"
+    ],
+    "description": "Form element / 表单容器"
+  },
+  "Form GET": {
+    "prefix": [
+      "form:get"
+    ],
+    "body": [
+      "<form action=\"${1}\" method=\"get\">",
+      "\t$0",
+      "</form>"
+    ],
+    "description": "Form with GET method / GET 提交表单"
+  },
+  "Form POST": {
+    "prefix": [
+      "form:post"
+    ],
+    "body": [
+      "<form action=\"${1}\" method=\"post\">",
+      "\t$0",
+      "</form>"
+    ],
+    "description": "Form with POST method / POST 提交表单"
+  },
+  "Input": {
+    "prefix": [
+      "input"
+    ],
+    "body": [
+      "<input type=\"${1|text,password,email,number,checkbox,radio,file,hidden,search,tel,url,date|}\" name=\"${2:name}\" id=\"${3:${2:name}}\">$0"
+    ],
+    "description": "Input element with type choices / 通用输入框"
+  },
+  "Input Text": {
+    "prefix": [
+      "input:text"
+    ],
+    "body": [
+      "<input type=\"text\" name=\"${1:name}\" id=\"${2:${1:name}}\" placeholder=\"${3}\">$0"
+    ],
+    "description": "Text input / 文本输入框"
+  },
+  "Input Password": {
+    "prefix": [
+      "input:password"
+    ],
+    "body": [
+      "<input type=\"password\" name=\"${1:password}\" id=\"${2:${1:password}}\">$0"
+    ],
+    "description": "Password input / 密码输入框"
+  },
+  "Input Email": {
+    "prefix": [
+      "input:email"
+    ],
+    "body": [
+      "<input type=\"email\" name=\"${1:email}\" id=\"${2:${1:email}}\" placeholder=\"${3:name@example.com}\">$0"
+    ],
+    "description": "Email input / 邮箱输入框"
+  },
+  "Input Number": {
+    "prefix": [
+      "input:number"
+    ],
+    "body": [
+      "<input type=\"number\" name=\"${1:quantity}\" id=\"${2:${1:quantity}}\" min=\"${3:0}\" max=\"${4:100}\">$0"
+    ],
+    "description": "Number input / 数字输入框"
+  },
+  "Input Checkbox": {
+    "prefix": [
+      "input:checkbox",
+      "checkbox"
+    ],
+    "body": [
+      "<input type=\"checkbox\" name=\"${1:name}\" id=\"${2:${1:name}}\" value=\"${3:value}\">$0"
+    ],
+    "description": "Checkbox input / 复选框"
+  },
+  "Input Radio": {
+    "prefix": [
+      "input:radio",
+      "radio"
+    ],
+    "body": [
+      "<input type=\"radio\" name=\"${1:name}\" id=\"${2:${1:name}}\" value=\"${3:value}\">$0"
+    ],
+    "description": "Radio button input / 单选框"
+  },
+  "Input Submit": {
+    "prefix": [
+      "input:submit"
+    ],
+    "body": [
+      "<input type=\"submit\" value=\"${1:Submit}\">$0"
+    ],
+    "description": "Submit input button / 提交按钮输入框"
+  },
+  "Input Reset": {
+    "prefix": [
+      "input:reset"
+    ],
+    "body": [
+      "<input type=\"reset\" value=\"${1:Reset}\">$0"
+    ],
+    "description": "Reset input button / 重置按钮输入框"
+  },
+  "Input Button": {
+    "prefix": [
+      "input:button"
+    ],
+    "body": [
+      "<input type=\"button\" value=\"${1:Click}\">$0"
+    ],
+    "description": "Button input / 普通按钮输入框"
+  },
+  "Input File": {
+    "prefix": [
+      "input:file"
+    ],
+    "body": [
+      "<input type=\"file\" name=\"${1:file}\" id=\"${2:${1:file}}\" accept=\"${3}\">$0"
+    ],
+    "description": "File upload input / 文件上传输入框"
+  },
+  "Input Hidden": {
+    "prefix": [
+      "input:hidden"
+    ],
+    "body": [
+      "<input type=\"hidden\" name=\"${1:name}\" value=\"${2}\">$0"
+    ],
+    "description": "Hidden form field / 隐藏字段"
+  },
+  "Input Date": {
+    "prefix": [
+      "input:date"
+    ],
+    "body": [
+      "<input type=\"date\" name=\"${1:date}\" id=\"${2:${1:date}}\">$0"
+    ],
+    "description": "Date picker input / 日期选择器"
+  },
+  "Input Time": {
+    "prefix": [
+      "input:time"
+    ],
+    "body": [
+      "<input type=\"time\" name=\"${1:time}\" id=\"${2:${1:time}}\">$0"
+    ],
+    "description": "Time picker input / 时间选择器"
+  },
+  "Input Range": {
+    "prefix": [
+      "input:range"
+    ],
+    "body": [
+      "<input type=\"range\" name=\"${1:range}\" id=\"${2:${1:range}}\" min=\"${3:0}\" max=\"${4:100}\" value=\"${5:50}\">$0"
+    ],
+    "description": "Range slider input / 滑块范围输入框"
+  },
+  "Input Search": {
+    "prefix": [
+      "input:search"
+    ],
+    "body": [
+      "<input type=\"search\" name=\"${1:q}\" id=\"${2:${1:q}}\" placeholder=\"${3:Search...}\">$0"
+    ],
+    "description": "Search input / 搜索输入框"
+  },
+  "Input Tel": {
+    "prefix": [
+      "input:tel"
+    ],
+    "body": [
+      "<input type=\"tel\" name=\"${1:phone}\" id=\"${2:${1:phone}}\">$0"
+    ],
+    "description": "Telephone input / 电话输入框"
+  },
+  "Input URL": {
+    "prefix": [
+      "input:url"
+    ],
+    "body": [
+      "<input type=\"url\" name=\"${1:url}\" id=\"${2:${1:url}}\" placeholder=\"${3:https://}\">$0"
+    ],
+    "description": "URL input / 网址输入框"
+  },
+  "Input Color": {
+    "prefix": [
+      "input:color"
+    ],
+    "body": [
+      "<input type=\"color\" name=\"${1:color}\" id=\"${2:${1:color}}\" value=\"${3:#000000}\">$0"
+    ],
+    "description": "Color picker input / 颜色选择器"
+  },
+  "Button": {
+    "prefix": [
+      "btn",
+      "button"
+    ],
+    "body": [
+      "<button type=\"${1|button,submit,reset|}\">${2:Button}</button>$0"
+    ],
+    "description": "Button element / 按钮标签"
+  },
+  "Button Submit": {
+    "prefix": [
+      "btn:submit"
+    ],
+    "body": [
+      "<button type=\"submit\">${1:Submit}</button>$0"
+    ],
+    "description": "Submit button / 提交按钮"
+  },
+  "Button Reset": {
+    "prefix": [
+      "btn:reset"
+    ],
+    "body": [
+      "<button type=\"reset\">${1:Reset}</button>$0"
+    ],
+    "description": "Reset button / 重置按钮"
+  },
+  "Lorem Ipsum": {
+    "prefix": [
+      "lorem"
+    ],
+    "body": [
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.$0"
+    ],
+    "description": "Generate Lorem Ipsum placeholder text / 生成 Lorem Ipsum 占位文本"
+  },
+  "Lorem Short": {
+    "prefix": [
+      "lorem10"
+    ],
+    "body": [
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.$0"
+    ],
+    "description": "Generate 10-word Lorem Ipsum text / 生成 10 词短占位文本"
+  },
+  "Comment": {
+    "prefix": [
+      "c",
+      "comment"
+    ],
+    "body": [
+      "<!-- ${1:comment} -->$0"
+    ],
+    "description": "HTML comment / HTML 注释"
+  }
+}
