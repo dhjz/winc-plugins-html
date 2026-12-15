@@ -39,7 +39,8 @@
   "@import": {
     "prefix": [
       "@import",
-      "@i"
+      "@i",
+      "import"
     ],
     "body": [
       "@import url('${1:style.css}');$0"
@@ -49,7 +50,8 @@
   "@media Query": {
     "prefix": [
       "@media",
-      "@m"
+      "@m",
+      "media"
     ],
     "body": [
       "@media (${1|max-width: 768px,min-width: 768px,max-width: 1024px,prefers-color-scheme: dark|}) {",
@@ -61,7 +63,8 @@
   "@keyframes": {
     "prefix": [
       "@keyframes",
-      "@kf"
+      "@kf",
+      "keyframes"
     ],
     "body": [
       "@keyframes ${1:name} {",
@@ -78,7 +81,8 @@
   "@font-face": {
     "prefix": [
       "@font-face",
-      "@ff"
+      "@ff",
+      "font-face"
     ],
     "body": [
       "@font-face {",
@@ -92,7 +96,8 @@
   "CSS Comment": {
     "prefix": [
       "/*",
-      "cmt"
+      "cmt",
+      "comment"
     ],
     "body": [
       "/* ${1:comment} */$0"
@@ -102,7 +107,8 @@
   "!important": {
     "prefix": [
       "!i",
-      "!important"
+      "!important",
+      "important"
     ],
     "body": [
       "!important$0"
@@ -111,7 +117,8 @@
   },
   "display": {
     "prefix": [
-      "d"
+      "d",
+      "display"
     ],
     "body": [
       "display: ${1|block,flex,grid,inline-block,inline-flex,inline,none|};$0"
@@ -120,7 +127,8 @@
   },
   "display: block": {
     "prefix": [
-      "db"
+      "db",
+      "display-block"
     ],
     "body": [
       "display: block;$0"
@@ -129,7 +137,8 @@
   },
   "display: inline": {
     "prefix": [
-      "di"
+      "di",
+      "display-inline"
     ],
     "body": [
       "display: inline;$0"
@@ -138,7 +147,8 @@
   },
   "display: inline-block": {
     "prefix": [
-      "dib"
+      "dib",
+      "display-inline-block"
     ],
     "body": [
       "display: inline-block;$0"
@@ -147,7 +157,8 @@
   },
   "display: none": {
     "prefix": [
-      "dn"
+      "dn",
+      "display-none"
     ],
     "body": [
       "display: none;$0"
@@ -156,7 +167,8 @@
   },
   "display: flex": {
     "prefix": [
-      "df"
+      "df",
+      "display-flex"
     ],
     "body": [
       "display: flex;$0"
@@ -165,7 +177,8 @@
   },
   "display: inline-flex": {
     "prefix": [
-      "dif"
+      "dif",
+      "display-inline-flex"
     ],
     "body": [
       "display: inline-flex;$0"
@@ -174,7 +187,8 @@
   },
   "display: grid": {
     "prefix": [
-      "dg"
+      "dg",
+      "display-grid"
     ],
     "body": [
       "display: grid;$0"
@@ -183,7 +197,8 @@
   },
   "position": {
     "prefix": [
-      "pos"
+      "pos",
+      "position"
     ],
     "body": [
       "position: ${1|relative,absolute,fixed,sticky,static|};$0"
@@ -193,7 +208,8 @@
   "position: relative": {
     "prefix": [
       "pos:r",
-      "posr"
+      "posr",
+      "position-relative"
     ],
     "body": [
       "position: relative;$0"
@@ -203,7 +219,8 @@
   "position: absolute": {
     "prefix": [
       "pos:a",
-      "posa"
+      "posa",
+      "position-absolute"
     ],
     "body": [
       "position: absolute;$0"
@@ -213,7 +230,8 @@
   "position: fixed": {
     "prefix": [
       "pos:f",
-      "posf"
+      "posf",
+      "position-fixed"
     ],
     "body": [
       "position: fixed;$0"
@@ -223,7 +241,8 @@
   "position: sticky": {
     "prefix": [
       "pos:st",
-      "post"
+      "post",
+      "position-sticky"
     ],
     "body": [
       "position: sticky;$0"
@@ -232,7 +251,8 @@
   },
   "top": {
     "prefix": [
-      "t"
+      "t",
+      "top"
     ],
     "body": [
       "top: ${1:0};$0"
@@ -241,7 +261,8 @@
   },
   "right": {
     "prefix": [
-      "r"
+      "r",
+      "right"
     ],
     "body": [
       "right: ${1:0};$0"
@@ -250,7 +271,8 @@
   },
   "bottom": {
     "prefix": [
-      "b"
+      "b",
+      "bottom"
     ],
     "body": [
       "bottom: ${1:0};$0"
@@ -259,7 +281,8 @@
   },
   "left": {
     "prefix": [
-      "l"
+      "l",
+      "left"
     ],
     "body": [
       "left: ${1:0};$0"
@@ -277,7 +300,8 @@
   },
   "z-index": {
     "prefix": [
-      "z"
+      "z",
+      "z-index"
     ],
     "body": [
       "z-index: ${1:1};$0"
@@ -286,7 +310,8 @@
   },
   "flex-direction": {
     "prefix": [
-      "fxd"
+      "fxd",
+      "flex-direction"
     ],
     "body": [
       "flex-direction: ${1|row,column,row-reverse,column-reverse|};$0"
@@ -295,7 +320,8 @@
   },
   "flex-wrap": {
     "prefix": [
-      "fxw"
+      "fxw",
+      "flex-wrap"
     ],
     "body": [
       "flex-wrap: ${1|wrap,nowrap,wrap-reverse|};$0"
@@ -304,7 +330,8 @@
   },
   "justify-content": {
     "prefix": [
-      "jc"
+      "jc",
+      "justify-content"
     ],
     "body": [
       "justify-content: ${1|center,space-between,space-around,space-evenly,flex-start,flex-end|};$0"
@@ -313,7 +340,8 @@
   },
   "justify-content: center": {
     "prefix": [
-      "jcc"
+      "jcc",
+      "justify-center"
     ],
     "body": [
       "justify-content: center;$0"
@@ -322,7 +350,8 @@
   },
   "justify-content: space-between": {
     "prefix": [
-      "jcsb"
+      "jcsb",
+      "justify-between"
     ],
     "body": [
       "justify-content: space-between;$0"
@@ -331,7 +360,8 @@
   },
   "align-items": {
     "prefix": [
-      "ai"
+      "ai",
+      "align-items"
     ],
     "body": [
       "align-items: ${1|center,flex-start,flex-end,stretch,baseline|};$0"
@@ -340,7 +370,8 @@
   },
   "align-items: center": {
     "prefix": [
-      "aic"
+      "aic",
+      "align-center"
     ],
     "body": [
       "align-items: center;$0"
@@ -389,7 +420,8 @@
   },
   "grid-template-columns": {
     "prefix": [
-      "gtc"
+      "gtc",
+      "grid-template-columns"
     ],
     "body": [
       "grid-template-columns: repeat(${1:3}, ${2:1fr});$0"
@@ -398,7 +430,8 @@
   },
   "grid-template-rows": {
     "prefix": [
-      "gtr"
+      "gtr",
+      "grid-template-rows"
     ],
     "body": [
       "grid-template-rows: ${1:auto};$0"
@@ -417,7 +450,8 @@
   },
   "margin": {
     "prefix": [
-      "m"
+      "m",
+      "margin"
     ],
     "body": [
       "margin: ${1:0};$0"
@@ -426,7 +460,8 @@
   },
   "margin: 0": {
     "prefix": [
-      "m0"
+      "m0",
+      "margin-0"
     ],
     "body": [
       "margin: 0;$0"
@@ -436,7 +471,8 @@
   "margin: 0 auto": {
     "prefix": [
       "ma",
-      "m:a"
+      "m:a",
+      "margin-auto"
     ],
     "body": [
       "margin: 0 auto;$0"
@@ -445,7 +481,8 @@
   },
   "margin-top": {
     "prefix": [
-      "mt"
+      "mt",
+      "margin-top"
     ],
     "body": [
       "margin-top: ${1:0};$0"
@@ -454,7 +491,8 @@
   },
   "margin-right": {
     "prefix": [
-      "mr"
+      "mr",
+      "margin-right"
     ],
     "body": [
       "margin-right: ${1:0};$0"
@@ -463,7 +501,8 @@
   },
   "margin-bottom": {
     "prefix": [
-      "mb"
+      "mb",
+      "margin-bottom"
     ],
     "body": [
       "margin-bottom: ${1:0};$0"
@@ -472,7 +511,8 @@
   },
   "margin-left": {
     "prefix": [
-      "ml"
+      "ml",
+      "margin-left"
     ],
     "body": [
       "margin-left: ${1:0};$0"
@@ -481,7 +521,8 @@
   },
   "padding": {
     "prefix": [
-      "p"
+      "p",
+      "padding"
     ],
     "body": [
       "padding: ${1:0};$0"
@@ -490,7 +531,8 @@
   },
   "padding: 0": {
     "prefix": [
-      "p0"
+      "p0",
+      "padding-0"
     ],
     "body": [
       "padding: 0;$0"
@@ -499,7 +541,8 @@
   },
   "padding-top": {
     "prefix": [
-      "pt"
+      "pt",
+      "padding-top"
     ],
     "body": [
       "padding-top: ${1:0};$0"
@@ -508,7 +551,8 @@
   },
   "padding-right": {
     "prefix": [
-      "pr"
+      "pr",
+      "padding-right"
     ],
     "body": [
       "padding-right: ${1:0};$0"
@@ -517,7 +561,8 @@
   },
   "padding-bottom": {
     "prefix": [
-      "pb"
+      "pb",
+      "padding-bottom"
     ],
     "body": [
       "padding-bottom: ${1:0};$0"
@@ -526,7 +571,8 @@
   },
   "padding-left": {
     "prefix": [
-      "pl"
+      "pl",
+      "padding-left"
     ],
     "body": [
       "padding-left: ${1:0};$0"
@@ -535,7 +581,8 @@
   },
   "width": {
     "prefix": [
-      "w"
+      "w",
+      "width"
     ],
     "body": [
       "width: ${1:100%};$0"
@@ -544,7 +591,8 @@
   },
   "height": {
     "prefix": [
-      "h"
+      "h",
+      "height"
     ],
     "body": [
       "height: ${1:100%};$0"
@@ -553,7 +601,8 @@
   },
   "max-width": {
     "prefix": [
-      "maw"
+      "maw",
+      "max-width"
     ],
     "body": [
       "max-width: ${1:1200px};$0"
@@ -562,7 +611,8 @@
   },
   "min-width": {
     "prefix": [
-      "miw"
+      "miw",
+      "min-width"
     ],
     "body": [
       "min-width: ${1:0};$0"
@@ -571,7 +621,8 @@
   },
   "max-height": {
     "prefix": [
-      "mah"
+      "mah",
+      "max-height"
     ],
     "body": [
       "max-height: ${1:100vh};$0"
@@ -580,7 +631,8 @@
   },
   "min-height": {
     "prefix": [
-      "mih"
+      "mih",
+      "min-height"
     ],
     "body": [
       "min-height: ${1:100vh};$0"
@@ -589,7 +641,8 @@
   },
   "box-sizing": {
     "prefix": [
-      "bxz"
+      "bxz",
+      "box-sizing"
     ],
     "body": [
       "box-sizing: ${1|border-box,content-box|};$0"
@@ -598,7 +651,8 @@
   },
   "color": {
     "prefix": [
-      "c"
+      "c",
+      "color"
     ],
     "body": [
       "color: ${1:#333};$0"
@@ -607,7 +661,8 @@
   },
   "font-size": {
     "prefix": [
-      "fz"
+      "fz",
+      "font-size"
     ],
     "body": [
       "font-size: ${1:16px};$0"
@@ -616,7 +671,8 @@
   },
   "font-weight": {
     "prefix": [
-      "fw"
+      "fw",
+      "font-weight"
     ],
     "body": [
       "font-weight: ${1|400,500,600,700,bold,normal|};$0"
@@ -625,7 +681,8 @@
   },
   "font-weight: bold": {
     "prefix": [
-      "fwb"
+      "fwb",
+      "font-weight-bold"
     ],
     "body": [
       "font-weight: bold;$0"
@@ -634,7 +691,8 @@
   },
   "font-family": {
     "prefix": [
-      "ff"
+      "ff",
+      "font-family"
     ],
     "body": [
       "font-family: ${1:system-ui, -apple-system, sans-serif};$0"
@@ -643,7 +701,8 @@
   },
   "line-height": {
     "prefix": [
-      "lh"
+      "lh",
+      "line-height"
     ],
     "body": [
       "line-height: ${1:1.5};$0"
@@ -652,7 +711,8 @@
   },
   "text-align": {
     "prefix": [
-      "ta"
+      "ta",
+      "text-align"
     ],
     "body": [
       "text-align: ${1|center,left,right,justify|};$0"
@@ -661,7 +721,8 @@
   },
   "text-align: center": {
     "prefix": [
-      "tac"
+      "tac",
+      "text-center"
     ],
     "body": [
       "text-align: center;$0"
@@ -670,7 +731,8 @@
   },
   "text-decoration": {
     "prefix": [
-      "td"
+      "td",
+      "text-decoration"
     ],
     "body": [
       "text-decoration: ${1|none,underline,line-through|};$0"
@@ -679,7 +741,8 @@
   },
   "text-decoration: none": {
     "prefix": [
-      "tdn"
+      "tdn",
+      "text-decoration-none"
     ],
     "body": [
       "text-decoration: none;$0"
@@ -688,7 +751,8 @@
   },
   "text-transform": {
     "prefix": [
-      "tt"
+      "tt",
+      "text-transform"
     ],
     "body": [
       "text-transform: ${1|uppercase,lowercase,capitalize,none|};$0"
@@ -697,7 +761,8 @@
   },
   "white-space": {
     "prefix": [
-      "whs"
+      "whs",
+      "white-space"
     ],
     "body": [
       "white-space: ${1|nowrap,pre,pre-wrap,normal|};$0"
@@ -729,7 +794,8 @@
   },
   "background": {
     "prefix": [
-      "bg"
+      "bg",
+      "background"
     ],
     "body": [
       "background: ${1:#fff};$0"
@@ -738,7 +804,8 @@
   },
   "background-color": {
     "prefix": [
-      "bgc"
+      "bgc",
+      "background-color"
     ],
     "body": [
       "background-color: ${1:#fff};$0"
@@ -747,7 +814,8 @@
   },
   "background-image": {
     "prefix": [
-      "bgi"
+      "bgi",
+      "background-image"
     ],
     "body": [
       "background-image: url('${1:image.jpg}');$0"
@@ -756,7 +824,8 @@
   },
   "background-repeat": {
     "prefix": [
-      "bgr"
+      "bgr",
+      "background-repeat"
     ],
     "body": [
       "background-repeat: ${1|no-repeat,repeat,repeat-x,repeat-y|};$0"
@@ -765,7 +834,8 @@
   },
   "background-position": {
     "prefix": [
-      "bgp"
+      "bgp",
+      "background-position"
     ],
     "body": [
       "background-position: ${1:center};$0"
@@ -774,7 +844,8 @@
   },
   "background-size": {
     "prefix": [
-      "bgsz"
+      "bgsz",
+      "background-size"
     ],
     "body": [
       "background-size: ${1|cover,contain,100% 100%|};$0"
@@ -783,7 +854,8 @@
   },
   "border": {
     "prefix": [
-      "bd"
+      "bd",
+      "border"
     ],
     "body": [
       "border: ${1:1px} ${2|solid,dashed,dotted|} ${3:#ddd};$0"
@@ -792,7 +864,8 @@
   },
   "border: none": {
     "prefix": [
-      "bdn"
+      "bdn",
+      "border-none"
     ],
     "body": [
       "border: none;$0"
@@ -801,7 +874,8 @@
   },
   "border-top": {
     "prefix": [
-      "bdt"
+      "bdt",
+      "border-top"
     ],
     "body": [
       "border-top: ${1:1px} solid ${2:#ddd};$0"
@@ -810,7 +884,8 @@
   },
   "border-right": {
     "prefix": [
-      "bdr"
+      "bdr",
+      "border-right"
     ],
     "body": [
       "border-right: ${1:1px} solid ${2:#ddd};$0"
@@ -819,7 +894,8 @@
   },
   "border-bottom": {
     "prefix": [
-      "bdb"
+      "bdb",
+      "border-bottom"
     ],
     "body": [
       "border-bottom: ${1:1px} solid ${2:#ddd};$0"
@@ -828,7 +904,8 @@
   },
   "border-left": {
     "prefix": [
-      "bdl"
+      "bdl",
+      "border-left"
     ],
     "body": [
       "border-left: ${1:1px} solid ${2:#ddd};$0"
@@ -837,7 +914,8 @@
   },
   "border-radius": {
     "prefix": [
-      "bdrs"
+      "bdrs",
+      "border-radius"
     ],
     "body": [
       "border-radius: ${1:8px};$0"
@@ -846,7 +924,8 @@
   },
   "box-shadow": {
     "prefix": [
-      "bxsh"
+      "bxsh",
+      "box-shadow"
     ],
     "body": [
       "box-shadow: ${1:0 2px 8px rgba(0, 0, 0, 0.1)};$0"
@@ -855,7 +934,8 @@
   },
   "opacity": {
     "prefix": [
-      "op"
+      "op",
+      "opacity"
     ],
     "body": [
       "opacity: ${1:0.5};$0"
@@ -864,7 +944,8 @@
   },
   "overflow": {
     "prefix": [
-      "ov"
+      "ov",
+      "overflow"
     ],
     "body": [
       "overflow: ${1|hidden,auto,scroll,visible|};$0"
@@ -873,7 +954,8 @@
   },
   "overflow: hidden": {
     "prefix": [
-      "ovh"
+      "ovh",
+      "overflow-hidden"
     ],
     "body": [
       "overflow: hidden;$0"
@@ -882,7 +964,8 @@
   },
   "overflow: auto": {
     "prefix": [
-      "ova"
+      "ova",
+      "overflow-auto"
     ],
     "body": [
       "overflow: auto;$0"
@@ -891,7 +974,9 @@
   },
   "list-style: none": {
     "prefix": [
-      "lisn"
+      "lisn",
+      "list-style",
+      "list-style-none"
     ],
     "body": [
       "list-style: none;$0"
@@ -900,7 +985,8 @@
   },
   "cursor": {
     "prefix": [
-      "cur"
+      "cur",
+      "cursor"
     ],
     "body": [
       "cursor: ${1|pointer,default,not-allowed,grab,text|};$0"
@@ -909,7 +995,8 @@
   },
   "cursor: pointer": {
     "prefix": [
-      "curp"
+      "curp",
+      "cursor-pointer"
     ],
     "body": [
       "cursor: pointer;$0"
@@ -918,7 +1005,8 @@
   },
   "user-select": {
     "prefix": [
-      "us"
+      "us",
+      "user-select"
     ],
     "body": [
       "user-select: ${1|none,text,all,auto|};$0"
@@ -927,7 +1015,8 @@
   },
   "pointer-events": {
     "prefix": [
-      "pe"
+      "pe",
+      "pointer-events"
     ],
     "body": [
       "pointer-events: ${1|none,auto|};$0"
@@ -936,7 +1025,8 @@
   },
   "transition": {
     "prefix": [
-      "trs"
+      "trs",
+      "transition"
     ],
     "body": [
       "transition: ${1:all} ${2:0.3s} ${3|ease,ease-in-out,linear|};$0"
@@ -945,7 +1035,8 @@
   },
   "transform": {
     "prefix": [
-      "trf"
+      "trf",
+      "transform"
     ],
     "body": [
       "transform: ${1|translate(-50%, -50%),scale(1.05),rotate(45deg)|};$0"
@@ -954,7 +1045,8 @@
   },
   "animation": {
     "prefix": [
-      "ani"
+      "ani",
+      "animation"
     ],
     "body": [
       "animation: ${1:name} ${2:1s} ${3|ease,linear,ease-in-out|} ${4|infinite,1,forwards|};$0"
@@ -963,7 +1055,8 @@
   },
   "object-fit": {
     "prefix": [
-      "objf"
+      "objf",
+      "object-fit"
     ],
     "body": [
       "object-fit: ${1|cover,contain,fill,none|};$0"
