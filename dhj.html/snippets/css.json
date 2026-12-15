@@ -1,0 +1,973 @@
+{
+  "CSS Reset": {
+    "prefix": [
+      "reset"
+    ],
+    "body": [
+      "*,",
+      "*::before,",
+      "*::after {",
+      "\tbox-sizing: border-box;",
+      "\tmargin: 0;",
+      "\tpadding: 0;",
+      "}$0"
+    ],
+    "description": "Basic CSS box-sizing and spacing reset / 基础 CSS 样式重置"
+  },
+  ":root Variables": {
+    "prefix": [
+      ":root",
+      "root"
+    ],
+    "body": [
+      ":root {",
+      "\t--${1:primary-color}: ${2:#3b82f6};",
+      "\t$0",
+      "}"
+    ],
+    "description": "CSS custom properties root block / :root 全局 CSS 变量"
+  },
+  "CSS Variable": {
+    "prefix": [
+      "var"
+    ],
+    "body": [
+      "var(--${1:name})$0"
+    ],
+    "description": "Reference a CSS custom property / 引用 CSS 变量"
+  },
+  "@import": {
+    "prefix": [
+      "@import",
+      "@i"
+    ],
+    "body": [
+      "@import url('${1:style.css}');$0"
+    ],
+    "description": "Import external stylesheet / 导入外部样式表"
+  },
+  "@media Query": {
+    "prefix": [
+      "@media",
+      "@m"
+    ],
+    "body": [
+      "@media (${1|max-width: 768px,min-width: 768px,max-width: 1024px,prefers-color-scheme: dark|}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Responsive media query block / 响应式媒体查询"
+  },
+  "@keyframes": {
+    "prefix": [
+      "@keyframes",
+      "@kf"
+    ],
+    "body": [
+      "@keyframes ${1:name} {",
+      "\tfrom {",
+      "\t\t$2",
+      "\t}",
+      "\tto {",
+      "\t\t$0",
+      "\t}",
+      "}"
+    ],
+    "description": "CSS animation keyframes / CSS 关键帧动画"
+  },
+  "@font-face": {
+    "prefix": [
+      "@font-face",
+      "@ff"
+    ],
+    "body": [
+      "@font-face {",
+      "\tfont-family: '${1:FontName}';",
+      "\tsrc: url('${2:font.woff2}') format('woff2');",
+      "\tfont-display: swap;",
+      "}$0"
+    ],
+    "description": "Custom web font declaration / 自定义字体声明"
+  },
+  "CSS Comment": {
+    "prefix": [
+      "/*",
+      "cmt"
+    ],
+    "body": [
+      "/* ${1:comment} */$0"
+    ],
+    "description": "CSS comment / CSS 注释"
+  },
+  "!important": {
+    "prefix": [
+      "!i",
+      "!important"
+    ],
+    "body": [
+      "!important$0"
+    ],
+    "description": "Important rule priority / 最高优先级标记"
+  },
+  "display": {
+    "prefix": [
+      "d"
+    ],
+    "body": [
+      "display: ${1|block,flex,grid,inline-block,inline-flex,inline,none|};$0"
+    ],
+    "description": "Display property / 显示模式"
+  },
+  "display: block": {
+    "prefix": [
+      "db"
+    ],
+    "body": [
+      "display: block;$0"
+    ],
+    "description": "Block display / 块级显示"
+  },
+  "display: inline": {
+    "prefix": [
+      "di"
+    ],
+    "body": [
+      "display: inline;$0"
+    ],
+    "description": "Inline display / 行内显示"
+  },
+  "display: inline-block": {
+    "prefix": [
+      "dib"
+    ],
+    "body": [
+      "display: inline-block;$0"
+    ],
+    "description": "Inline-block display / 行内块显示"
+  },
+  "display: none": {
+    "prefix": [
+      "dn"
+    ],
+    "body": [
+      "display: none;$0"
+    ],
+    "description": "Hide element / 隐藏元素"
+  },
+  "display: flex": {
+    "prefix": [
+      "df"
+    ],
+    "body": [
+      "display: flex;$0"
+    ],
+    "description": "Flex container / 弹性布局"
+  },
+  "display: inline-flex": {
+    "prefix": [
+      "dif"
+    ],
+    "body": [
+      "display: inline-flex;$0"
+    ],
+    "description": "Inline flex container / 行内弹性布局"
+  },
+  "display: grid": {
+    "prefix": [
+      "dg"
+    ],
+    "body": [
+      "display: grid;$0"
+    ],
+    "description": "Grid container / 网格布局"
+  },
+  "position": {
+    "prefix": [
+      "pos"
+    ],
+    "body": [
+      "position: ${1|relative,absolute,fixed,sticky,static|};$0"
+    ],
+    "description": "Position property / 定位方式"
+  },
+  "position: relative": {
+    "prefix": [
+      "pos:r",
+      "posr"
+    ],
+    "body": [
+      "position: relative;$0"
+    ],
+    "description": "Relative positioning / 相对定位"
+  },
+  "position: absolute": {
+    "prefix": [
+      "pos:a",
+      "posa"
+    ],
+    "body": [
+      "position: absolute;$0"
+    ],
+    "description": "Absolute positioning / 绝对定位"
+  },
+  "position: fixed": {
+    "prefix": [
+      "pos:f",
+      "posf"
+    ],
+    "body": [
+      "position: fixed;$0"
+    ],
+    "description": "Fixed positioning / 固定定位"
+  },
+  "position: sticky": {
+    "prefix": [
+      "pos:st",
+      "post"
+    ],
+    "body": [
+      "position: sticky;$0"
+    ],
+    "description": "Sticky positioning / 粘性定位"
+  },
+  "top": {
+    "prefix": [
+      "t"
+    ],
+    "body": [
+      "top: ${1:0};$0"
+    ],
+    "description": "Top offset / 顶部偏移"
+  },
+  "right": {
+    "prefix": [
+      "r"
+    ],
+    "body": [
+      "right: ${1:0};$0"
+    ],
+    "description": "Right offset / 右侧偏移"
+  },
+  "bottom": {
+    "prefix": [
+      "b"
+    ],
+    "body": [
+      "bottom: ${1:0};$0"
+    ],
+    "description": "Bottom offset / 底部偏移"
+  },
+  "left": {
+    "prefix": [
+      "l"
+    ],
+    "body": [
+      "left: ${1:0};$0"
+    ],
+    "description": "Left offset / 左侧偏移"
+  },
+  "inset": {
+    "prefix": [
+      "inset"
+    ],
+    "body": [
+      "inset: ${1:0};$0"
+    ],
+    "description": "Logical top/right/bottom/left / 四边偏移简写"
+  },
+  "z-index": {
+    "prefix": [
+      "z"
+    ],
+    "body": [
+      "z-index: ${1:1};$0"
+    ],
+    "description": "Stack order / 层叠顺序"
+  },
+  "flex-direction": {
+    "prefix": [
+      "fxd"
+    ],
+    "body": [
+      "flex-direction: ${1|row,column,row-reverse,column-reverse|};$0"
+    ],
+    "description": "Flex main axis direction / 弹性主轴方向"
+  },
+  "flex-wrap": {
+    "prefix": [
+      "fxw"
+    ],
+    "body": [
+      "flex-wrap: ${1|wrap,nowrap,wrap-reverse|};$0"
+    ],
+    "description": "Flex item wrapping / 弹性换行"
+  },
+  "justify-content": {
+    "prefix": [
+      "jc"
+    ],
+    "body": [
+      "justify-content: ${1|center,space-between,space-around,space-evenly,flex-start,flex-end|};$0"
+    ],
+    "description": "Main axis alignment / 主轴对齐方式"
+  },
+  "justify-content: center": {
+    "prefix": [
+      "jcc"
+    ],
+    "body": [
+      "justify-content: center;$0"
+    ],
+    "description": "Center along main axis / 主轴居中"
+  },
+  "justify-content: space-between": {
+    "prefix": [
+      "jcsb"
+    ],
+    "body": [
+      "justify-content: space-between;$0"
+    ],
+    "description": "Space between items / 主轴两端对齐"
+  },
+  "align-items": {
+    "prefix": [
+      "ai"
+    ],
+    "body": [
+      "align-items: ${1|center,flex-start,flex-end,stretch,baseline|};$0"
+    ],
+    "description": "Cross axis alignment / 交叉轴对齐方式"
+  },
+  "align-items: center": {
+    "prefix": [
+      "aic"
+    ],
+    "body": [
+      "align-items: center;$0"
+    ],
+    "description": "Center along cross axis / 交叉轴居中"
+  },
+  "flex": {
+    "prefix": [
+      "flex"
+    ],
+    "body": [
+      "flex: ${1:1};$0"
+    ],
+    "description": "Flex grow/shrink/basis shorthand / 弹性项缩放简写"
+  },
+  "gap": {
+    "prefix": [
+      "gap"
+    ],
+    "body": [
+      "gap: ${1:16px};$0"
+    ],
+    "description": "Grid or flex gap / 行列间距"
+  },
+  "Flex Center": {
+    "prefix": [
+      "flex-center"
+    ],
+    "body": [
+      "display: flex;",
+      "justify-content: center;",
+      "align-items: center;$0"
+    ],
+    "description": "Center children with Flexbox / Flex 水平垂直居中"
+  },
+  "Flex Between": {
+    "prefix": [
+      "flex-between"
+    ],
+    "body": [
+      "display: flex;",
+      "justify-content: space-between;",
+      "align-items: center;$0"
+    ],
+    "description": "Space between with vertical center / Flex 两端对齐且垂直居中"
+  },
+  "grid-template-columns": {
+    "prefix": [
+      "gtc"
+    ],
+    "body": [
+      "grid-template-columns: repeat(${1:3}, ${2:1fr});$0"
+    ],
+    "description": "Grid column tracks / 网格列定义"
+  },
+  "grid-template-rows": {
+    "prefix": [
+      "gtr"
+    ],
+    "body": [
+      "grid-template-rows: ${1:auto};$0"
+    ],
+    "description": "Grid row tracks / 网格行定义"
+  },
+  "Grid Center": {
+    "prefix": [
+      "place-center"
+    ],
+    "body": [
+      "display: grid;",
+      "place-items: center;$0"
+    ],
+    "description": "Center children with CSS Grid / Grid 水平垂直居中"
+  },
+  "margin": {
+    "prefix": [
+      "m"
+    ],
+    "body": [
+      "margin: ${1:0};$0"
+    ],
+    "description": "Outer margin / 外边距"
+  },
+  "margin: 0": {
+    "prefix": [
+      "m0"
+    ],
+    "body": [
+      "margin: 0;$0"
+    ],
+    "description": "Zero margin / 外边距清零"
+  },
+  "margin: 0 auto": {
+    "prefix": [
+      "ma",
+      "m:a"
+    ],
+    "body": [
+      "margin: 0 auto;$0"
+    ],
+    "description": "Center block horizontally / 水平居中外边距"
+  },
+  "margin-top": {
+    "prefix": [
+      "mt"
+    ],
+    "body": [
+      "margin-top: ${1:0};$0"
+    ],
+    "description": "Top margin / 上外边距"
+  },
+  "margin-right": {
+    "prefix": [
+      "mr"
+    ],
+    "body": [
+      "margin-right: ${1:0};$0"
+    ],
+    "description": "Right margin / 右外边距"
+  },
+  "margin-bottom": {
+    "prefix": [
+      "mb"
+    ],
+    "body": [
+      "margin-bottom: ${1:0};$0"
+    ],
+    "description": "Bottom margin / 下外边距"
+  },
+  "margin-left": {
+    "prefix": [
+      "ml"
+    ],
+    "body": [
+      "margin-left: ${1:0};$0"
+    ],
+    "description": "Left margin / 左外边距"
+  },
+  "padding": {
+    "prefix": [
+      "p"
+    ],
+    "body": [
+      "padding: ${1:0};$0"
+    ],
+    "description": "Inner padding / 内边距"
+  },
+  "padding: 0": {
+    "prefix": [
+      "p0"
+    ],
+    "body": [
+      "padding: 0;$0"
+    ],
+    "description": "Zero padding / 内边距清零"
+  },
+  "padding-top": {
+    "prefix": [
+      "pt"
+    ],
+    "body": [
+      "padding-top: ${1:0};$0"
+    ],
+    "description": "Top padding / 上内边距"
+  },
+  "padding-right": {
+    "prefix": [
+      "pr"
+    ],
+    "body": [
+      "padding-right: ${1:0};$0"
+    ],
+    "description": "Right padding / 右内边距"
+  },
+  "padding-bottom": {
+    "prefix": [
+      "pb"
+    ],
+    "body": [
+      "padding-bottom: ${1:0};$0"
+    ],
+    "description": "Bottom padding / 下内边距"
+  },
+  "padding-left": {
+    "prefix": [
+      "pl"
+    ],
+    "body": [
+      "padding-left: ${1:0};$0"
+    ],
+    "description": "Left padding / 左内边距"
+  },
+  "width": {
+    "prefix": [
+      "w"
+    ],
+    "body": [
+      "width: ${1:100%};$0"
+    ],
+    "description": "Element width / 宽度"
+  },
+  "height": {
+    "prefix": [
+      "h"
+    ],
+    "body": [
+      "height: ${1:100%};$0"
+    ],
+    "description": "Element height / 高度"
+  },
+  "max-width": {
+    "prefix": [
+      "maw"
+    ],
+    "body": [
+      "max-width: ${1:1200px};$0"
+    ],
+    "description": "Maximum width / 最大宽度"
+  },
+  "min-width": {
+    "prefix": [
+      "miw"
+    ],
+    "body": [
+      "min-width: ${1:0};$0"
+    ],
+    "description": "Minimum width / 最小宽度"
+  },
+  "max-height": {
+    "prefix": [
+      "mah"
+    ],
+    "body": [
+      "max-height: ${1:100vh};$0"
+    ],
+    "description": "Maximum height / 最大高度"
+  },
+  "min-height": {
+    "prefix": [
+      "mih"
+    ],
+    "body": [
+      "min-height: ${1:100vh};$0"
+    ],
+    "description": "Minimum height / 最小高度"
+  },
+  "box-sizing": {
+    "prefix": [
+      "bxz"
+    ],
+    "body": [
+      "box-sizing: ${1|border-box,content-box|};$0"
+    ],
+    "description": "Box model calculation / 盒模型计算方式"
+  },
+  "color": {
+    "prefix": [
+      "c"
+    ],
+    "body": [
+      "color: ${1:#333};$0"
+    ],
+    "description": "Text color / 文本颜色"
+  },
+  "font-size": {
+    "prefix": [
+      "fz"
+    ],
+    "body": [
+      "font-size: ${1:16px};$0"
+    ],
+    "description": "Font size / 字体大小"
+  },
+  "font-weight": {
+    "prefix": [
+      "fw"
+    ],
+    "body": [
+      "font-weight: ${1|400,500,600,700,bold,normal|};$0"
+    ],
+    "description": "Font weight / 字重"
+  },
+  "font-weight: bold": {
+    "prefix": [
+      "fwb"
+    ],
+    "body": [
+      "font-weight: bold;$0"
+    ],
+    "description": "Bold font weight / 粗体字重"
+  },
+  "font-family": {
+    "prefix": [
+      "ff"
+    ],
+    "body": [
+      "font-family: ${1:system-ui, -apple-system, sans-serif};$0"
+    ],
+    "description": "Font family stack / 字体族"
+  },
+  "line-height": {
+    "prefix": [
+      "lh"
+    ],
+    "body": [
+      "line-height: ${1:1.5};$0"
+    ],
+    "description": "Line height / 行高"
+  },
+  "text-align": {
+    "prefix": [
+      "ta"
+    ],
+    "body": [
+      "text-align: ${1|center,left,right,justify|};$0"
+    ],
+    "description": "Text horizontal alignment / 文本对齐"
+  },
+  "text-align: center": {
+    "prefix": [
+      "tac"
+    ],
+    "body": [
+      "text-align: center;$0"
+    ],
+    "description": "Center text / 文本居中"
+  },
+  "text-decoration": {
+    "prefix": [
+      "td"
+    ],
+    "body": [
+      "text-decoration: ${1|none,underline,line-through|};$0"
+    ],
+    "description": "Text decoration / 文本装饰线"
+  },
+  "text-decoration: none": {
+    "prefix": [
+      "tdn"
+    ],
+    "body": [
+      "text-decoration: none;$0"
+    ],
+    "description": "Remove text underline / 去除文本下划线"
+  },
+  "text-transform": {
+    "prefix": [
+      "tt"
+    ],
+    "body": [
+      "text-transform: ${1|uppercase,lowercase,capitalize,none|};$0"
+    ],
+    "description": "Text case transform / 字母大小写转换"
+  },
+  "white-space": {
+    "prefix": [
+      "whs"
+    ],
+    "body": [
+      "white-space: ${1|nowrap,pre,pre-wrap,normal|};$0"
+    ],
+    "description": "White space handling / 空白符与换行处理"
+  },
+  "Single-line Ellipsis": {
+    "prefix": [
+      "ellipsis"
+    ],
+    "body": [
+      "overflow: hidden;",
+      "text-overflow: ellipsis;",
+      "white-space: nowrap;$0"
+    ],
+    "description": "Single-line text truncation / 单行文本溢出省略"
+  },
+  "Multi-line Clamp": {
+    "prefix": [
+      "line-clamp"
+    ],
+    "body": [
+      "display: -webkit-box;",
+      "-webkit-line-clamp: ${1:2};",
+      "-webkit-box-orient: vertical;",
+      "overflow: hidden;$0"
+    ],
+    "description": "Multi-line text truncation / 多行文本溢出省略"
+  },
+  "background": {
+    "prefix": [
+      "bg"
+    ],
+    "body": [
+      "background: ${1:#fff};$0"
+    ],
+    "description": "Background shorthand / 背景简写"
+  },
+  "background-color": {
+    "prefix": [
+      "bgc"
+    ],
+    "body": [
+      "background-color: ${1:#fff};$0"
+    ],
+    "description": "Background color / 背景颜色"
+  },
+  "background-image": {
+    "prefix": [
+      "bgi"
+    ],
+    "body": [
+      "background-image: url('${1:image.jpg}');$0"
+    ],
+    "description": "Background image URL / 背景图片"
+  },
+  "background-repeat": {
+    "prefix": [
+      "bgr"
+    ],
+    "body": [
+      "background-repeat: ${1|no-repeat,repeat,repeat-x,repeat-y|};$0"
+    ],
+    "description": "Background repeat mode / 背景平铺方式"
+  },
+  "background-position": {
+    "prefix": [
+      "bgp"
+    ],
+    "body": [
+      "background-position: ${1:center};$0"
+    ],
+    "description": "Background position / 背景定位"
+  },
+  "background-size": {
+    "prefix": [
+      "bgsz"
+    ],
+    "body": [
+      "background-size: ${1|cover,contain,100% 100%|};$0"
+    ],
+    "description": "Background size / 背景尺寸"
+  },
+  "border": {
+    "prefix": [
+      "bd"
+    ],
+    "body": [
+      "border: ${1:1px} ${2|solid,dashed,dotted|} ${3:#ddd};$0"
+    ],
+    "description": "Border shorthand / 边框简写"
+  },
+  "border: none": {
+    "prefix": [
+      "bdn"
+    ],
+    "body": [
+      "border: none;$0"
+    ],
+    "description": "Remove border / 去除边框"
+  },
+  "border-top": {
+    "prefix": [
+      "bdt"
+    ],
+    "body": [
+      "border-top: ${1:1px} solid ${2:#ddd};$0"
+    ],
+    "description": "Top border / 上边框"
+  },
+  "border-right": {
+    "prefix": [
+      "bdr"
+    ],
+    "body": [
+      "border-right: ${1:1px} solid ${2:#ddd};$0"
+    ],
+    "description": "Right border / 右边框"
+  },
+  "border-bottom": {
+    "prefix": [
+      "bdb"
+    ],
+    "body": [
+      "border-bottom: ${1:1px} solid ${2:#ddd};$0"
+    ],
+    "description": "Bottom border / 下边框"
+  },
+  "border-left": {
+    "prefix": [
+      "bdl"
+    ],
+    "body": [
+      "border-left: ${1:1px} solid ${2:#ddd};$0"
+    ],
+    "description": "Left border / 左边框"
+  },
+  "border-radius": {
+    "prefix": [
+      "bdrs"
+    ],
+    "body": [
+      "border-radius: ${1:8px};$0"
+    ],
+    "description": "Rounded corners / 圆角"
+  },
+  "box-shadow": {
+    "prefix": [
+      "bxsh"
+    ],
+    "body": [
+      "box-shadow: ${1:0 2px 8px rgba(0, 0, 0, 0.1)};$0"
+    ],
+    "description": "Box shadow / 盒阴影"
+  },
+  "opacity": {
+    "prefix": [
+      "op"
+    ],
+    "body": [
+      "opacity: ${1:0.5};$0"
+    ],
+    "description": "Element opacity / 透明度"
+  },
+  "overflow": {
+    "prefix": [
+      "ov"
+    ],
+    "body": [
+      "overflow: ${1|hidden,auto,scroll,visible|};$0"
+    ],
+    "description": "Overflow behavior / 溢出处理"
+  },
+  "overflow: hidden": {
+    "prefix": [
+      "ovh"
+    ],
+    "body": [
+      "overflow: hidden;$0"
+    ],
+    "description": "Hide overflow / 溢出隐藏"
+  },
+  "overflow: auto": {
+    "prefix": [
+      "ova"
+    ],
+    "body": [
+      "overflow: auto;$0"
+    ],
+    "description": "Scroll when needed / 溢出自动滚动"
+  },
+  "list-style: none": {
+    "prefix": [
+      "lisn"
+    ],
+    "body": [
+      "list-style: none;$0"
+    ],
+    "description": "Remove list markers / 清除列表默认符号"
+  },
+  "cursor": {
+    "prefix": [
+      "cur"
+    ],
+    "body": [
+      "cursor: ${1|pointer,default,not-allowed,grab,text|};$0"
+    ],
+    "description": "Mouse cursor style / 鼠标指针样式"
+  },
+  "cursor: pointer": {
+    "prefix": [
+      "curp"
+    ],
+    "body": [
+      "cursor: pointer;$0"
+    ],
+    "description": "Pointer cursor / 手型指针"
+  },
+  "user-select": {
+    "prefix": [
+      "us"
+    ],
+    "body": [
+      "user-select: ${1|none,text,all,auto|};$0"
+    ],
+    "description": "Text selection behavior / 文本选中控制"
+  },
+  "pointer-events": {
+    "prefix": [
+      "pe"
+    ],
+    "body": [
+      "pointer-events: ${1|none,auto|};$0"
+    ],
+    "description": "Pointer event target / 鼠标事件穿透控制"
+  },
+  "transition": {
+    "prefix": [
+      "trs"
+    ],
+    "body": [
+      "transition: ${1:all} ${2:0.3s} ${3|ease,ease-in-out,linear|};$0"
+    ],
+    "description": "CSS transition effect / 过渡动画"
+  },
+  "transform": {
+    "prefix": [
+      "trf"
+    ],
+    "body": [
+      "transform: ${1|translate(-50%, -50%),scale(1.05),rotate(45deg)|};$0"
+    ],
+    "description": "2D/3D transform / 变换属性"
+  },
+  "animation": {
+    "prefix": [
+      "ani"
+    ],
+    "body": [
+      "animation: ${1:name} ${2:1s} ${3|ease,linear,ease-in-out|} ${4|infinite,1,forwards|};$0"
+    ],
+    "description": "CSS animation shorthand / 动画简写"
+  },
+  "object-fit": {
+    "prefix": [
+      "objf"
+    ],
+    "body": [
+      "object-fit: ${1|cover,contain,fill,none|};$0"
+    ],
+    "description": "Replaced element fit / 图片视频填充方式"
+  }
+}

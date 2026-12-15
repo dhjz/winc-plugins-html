@@ -1,4 +1,4 @@
 {
-  "plugin.name": "HTML & Emmet Snippets",
-  "plugin.description": "Provides common HTML5 and Emmet-style code snippets for HTML and Vue files."
+  "plugin.name": "HTML, CSS & Emmet Snippets",
+  "plugin.description": "Provides common HTML5, CSS and Emmet-style code snippets for HTML, Vue and CSS/SCSS/Less files."
 }

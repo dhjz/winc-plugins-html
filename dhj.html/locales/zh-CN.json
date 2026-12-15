@@ -1,4 +1,4 @@
 {
-  "plugin.name": "HTML 与 Emmet 代码片段",
-  "plugin.description": "为 HTML 与 Vue 文件提供常用的 HTML5 及 Emmet 风格代码片段。"
+  "plugin.name": "HTML、CSS 与 Emmet 代码片段",
+  "plugin.description": "为 HTML、Vue 与 CSS/SCSS/Less 文件提供常用的 HTML5、CSS 及 Emmet 风格代码片段。"
 }
