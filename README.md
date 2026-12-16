@@ -6,19 +6,12 @@
 
 ```
 .
-├── dhj.html/          # HTML、Vue 与 CSS/SCSS/Less 代码片段（id: dhj.html）
-│   ├── plugin.json
-│   ├── OVERVIEW.md    # 插件详细说明（英文 + 中文）
-│   ├── CHANGELOG.md
-│   ├── locales/       # en-US.json / zh-CN.json
-│   └── snippets/      # css / document / dom / emmet / html / javascript
-└── javascript/        # JavaScript 与 TypeScript 工具链（id: winc.javascript）
+└── dhj.html/          # HTML、Vue 与 CSS/SCSS/Less 代码片段（id: dhj.html）
     ├── plugin.json
-    ├── OVERVIEW.md
+    ├── OVERVIEW.md    # 插件详细说明（英文 + 中文）
     ├── CHANGELOG.md
-    ├── icons/         # lint.svg / test-file.svg
-    ├── locales/
-    └── snippets/      # common / javascript / react / typescript
+    ├── locales/       # en-US.json / zh-CN.json
+    └── snippets/      # css / document / dom / emmet / html / javascript
 ```
 
 ## 插件一览
@@ -47,18 +40,7 @@
 }
 ```
 
-### javascript — JavaScript 与 TypeScript
-
-版本 1.1.0，要求 Winc `>=0.2.713`，声明了 `node`、`npm`、`pnpm`、`yarn`、`bun`、`sh`、`powershell` 等进程权限，首次启用时需在 Winc 中确认。
-
-- **运行**：`JavaScript: Run File`（工具栏按钮 / `ctrl+alt+n`）、带参数运行，TypeScript 可用 Node.js `--experimental-strip-types`、`tsx` 或 `ts-node` 运行。
-- **测试**：`Test Current File` 与 `Run Test at Cursor`，按设置或项目 `node_modules` 自动选用 Vitest、Jest 或 `node --test`。
-- **项目脚本**：按锁文件（`pnpm-lock.yaml` → `yarn.lock` → `bun.lock(b)` → npm）选择包管理器，执行 install / test / start / build / 任意 script。
-- **检查与格式化**：`tsc --noEmit` 类型检查、ESLint 检查与修复、Prettier 格式化，诊断直接显示在编辑器中。
-- **设置**：`typescriptRunner`（`node` / `tsx` / `ts-node`）、`testRunner`（`auto` / `vitest` / `jest` / `node`）、`lintOnSave`。
-- **片段**：28 条 JS/TS 通用片段，另加 JavaScript 5 条、TypeScript 13 条、React（JS 与 TSX）5 条。
-
-各插件的完整命令、设置、所需程序与已知限制见各自的 `OVERVIEW.md`（中英双语）；版本变更见 `CHANGELOG.md`。
+插件的完整命令、设置、所需程序与已知限制见 `OVERVIEW.md`（中英双语）；版本变更见 `CHANGELOG.md`。
 
 ## 安装与使用
 
@@ -70,8 +52,8 @@
    ```
 
 3. 在 Winc 中打开 **Settings → Plugins**，选择 **Add plugin → Choose ZIP Archive**，指向打包后的单个插件目录（例如 `dhj.html` 压缩成的 zip）；也可将插件目录注册为本地开发插件，改动即时生效。
-4. 启用插件并按提示批准它请求启动的程序（`dhj.html` 无需批准任何程序）。
-5. 在对应语言的文档中输入片段前缀，从补全列表中选择，或在命令面板中使用「插入代码片段」；`javascript` 插件的命令同时出现在工具栏、右键菜单与命令面板中。
+4. 启用插件（`dhj.html` 无需批准任何程序）。
+5. 在对应语言的文档中输入片段前缀，从补全列表中选择，或在命令面板中使用「插入代码片段」。
 
 ## 开发
 
