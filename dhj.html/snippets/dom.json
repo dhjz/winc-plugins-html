@@ -588,5 +588,284 @@
       "Array.isArray(${1:value})$0"
     ],
     "description": "Determines whether the passed value is an Array"
+  },
+  "console.log": {
+    "prefix": [
+      "console.log"
+    ],
+    "body": [
+      "console.log(${1})$0"
+    ],
+    "description": "Outputs a message to the console"
+  },
+  "console.info": {
+    "prefix": [
+      "console.info"
+    ],
+    "body": [
+      "console.info(${1})$0"
+    ],
+    "description": "Outputs an informational message to the console"
+  },
+  "console.dir": {
+    "prefix": [
+      "console.dir"
+    ],
+    "body": [
+      "console.dir(${1:obj})$0"
+    ],
+    "description": "Displays an interactive list of the properties of a JavaScript object"
+  },
+  "console.time": {
+    "prefix": [
+      "console.time"
+    ],
+    "body": [
+      "console.time('${1:label}')$0"
+    ],
+    "description": "Starts a timer you can use to track how long an operation takes"
+  },
+  "console.timeEnd": {
+    "prefix": [
+      "console.timeEnd"
+    ],
+    "body": [
+      "console.timeEnd('${1:label}')$0"
+    ],
+    "description": "Stops a timer previously started by console.time()"
+  },
+  "Promise.all": {
+    "prefix": [
+      "Promise.all"
+    ],
+    "body": [
+      "await Promise.all([${1:promises}])$0"
+    ],
+    "description": "Fulfills when all of the promises fulfill, or rejects when any rejects"
+  },
+  "Promise.allSettled": {
+    "prefix": [
+      "Promise.allSettled"
+    ],
+    "body": [
+      "await Promise.allSettled([${1:promises}])$0"
+    ],
+    "description": "Fulfills when all of the given promises have either fulfilled or rejected"
+  },
+  "Promise.race": {
+    "prefix": [
+      "Promise.race"
+    ],
+    "body": [
+      "await Promise.race([${1:promises}])$0"
+    ],
+    "description": "Settles as soon as one of the promises in the iterable settles"
+  },
+  "Promise.resolve": {
+    "prefix": [
+      "Promise.resolve"
+    ],
+    "body": [
+      "Promise.resolve(${1:value})$0"
+    ],
+    "description": "Returns a Promise object that is resolved with a given value"
+  },
+  "Promise.reject": {
+    "prefix": [
+      "Promise.reject"
+    ],
+    "body": [
+      "Promise.reject(new Error('${1:message}'))$0"
+    ],
+    "description": "Returns a Promise object that is rejected with a given reason"
+  },
+  "encodeURIComponent": {
+    "prefix": [
+      "encodeURIComponent"
+    ],
+    "body": [
+      "encodeURIComponent(${1:str})$0"
+    ],
+    "description": "Encodes a URI component by replacing special characters with UTF-8 escape sequences"
+  },
+  "decodeURIComponent": {
+    "prefix": [
+      "decodeURIComponent"
+    ],
+    "body": [
+      "decodeURIComponent(${1:encodedURI})$0"
+    ],
+    "description": "Decodes a URI component previously created by encodeURIComponent"
+  },
+  "window.history.back": {
+    "prefix": [
+      "window.history.back"
+    ],
+    "body": [
+      "window.history.back()$0"
+    ],
+    "description": "Moves backward one page in the session history"
+  },
+  "window.location.replace": {
+    "prefix": [
+      "window.location.replace"
+    ],
+    "body": [
+      "window.location.replace('${1:url}')$0"
+    ],
+    "description": "Replaces the current resource with the one at the provided URL"
+  },
+  "window.innerWidth": {
+    "prefix": [
+      "window.innerWidth"
+    ],
+    "body": [
+      "window.innerWidth$0"
+    ],
+    "description": "Returns the interior width of the window in pixels"
+  },
+  "window.innerHeight": {
+    "prefix": [
+      "window.innerHeight"
+    ],
+    "body": [
+      "window.innerHeight$0"
+    ],
+    "description": "Returns the interior height of the window in pixels"
+  },
+  "alert": {
+    "prefix": [
+      "alert"
+    ],
+    "body": [
+      "alert('${1:message}')$0"
+    ],
+    "description": "Displays an alert dialog with the specified content and an OK button"
+  },
+  "confirm": {
+    "prefix": [
+      "confirm"
+    ],
+    "body": [
+      "confirm('${1:message}')$0"
+    ],
+    "description": "Displays a modal dialog with a message and OK/Cancel buttons"
+  },
+  "prompt": {
+    "prefix": [
+      "prompt"
+    ],
+    "body": [
+      "prompt('${1:message}', '${2:default}')$0"
+    ],
+    "description": "Displays a dialog prompting the user to input some text"
+  },
+  "Object.fromEntries": {
+    "prefix": [
+      "Object.fromEntries"
+    ],
+    "body": [
+      "Object.fromEntries(${1:iterable})$0"
+    ],
+    "description": "Transforms a list of key-value pairs into an object"
+  },
+  "Object.hasOwn": {
+    "prefix": [
+      "Object.hasOwn"
+    ],
+    "body": [
+      "Object.hasOwn(${1:obj}, '${2:prop}')$0"
+    ],
+    "description": "Returns true if the specified object has the indicated property as its own property"
+  },
+  "Math.floor": {
+    "prefix": [
+      "Math.floor"
+    ],
+    "body": [
+      "Math.floor(${1:x})$0"
+    ],
+    "description": "Rounds down and returns the largest integer less than or equal to a given number"
+  },
+  "Math.ceil": {
+    "prefix": [
+      "Math.ceil"
+    ],
+    "body": [
+      "Math.ceil(${1:x})$0"
+    ],
+    "description": "Rounds up and returns the smallest integer greater than or equal to a given number"
+  },
+  "Math.round": {
+    "prefix": [
+      "Math.round"
+    ],
+    "body": [
+      "Math.round(${1:x})$0"
+    ],
+    "description": "Returns the value of a number rounded to the nearest integer"
+  },
+  "Math.random": {
+    "prefix": [
+      "Math.random"
+    ],
+    "body": [
+      "Math.random()$0"
+    ],
+    "description": "Returns a floating-point, pseudo-random number in the range 0 to less than 1"
+  },
+  "Math.max": {
+    "prefix": [
+      "Math.max"
+    ],
+    "body": [
+      "Math.max(${1:values})$0"
+    ],
+    "description": "Returns the largest of the numbers given as input parameters"
+  },
+  "Math.min": {
+    "prefix": [
+      "Math.min"
+    ],
+    "body": [
+      "Math.min(${1:values})$0"
+    ],
+    "description": "Returns the smallest of the numbers given as input parameters"
+  },
+  "Number.isNaN": {
+    "prefix": [
+      "Number.isNaN"
+    ],
+    "body": [
+      "Number.isNaN(${1:value})$0"
+    ],
+    "description": "Determines whether the passed value is NaN and its type is Number"
+  },
+  "Number.isFinite": {
+    "prefix": [
+      "Number.isFinite"
+    ],
+    "body": [
+      "Number.isFinite(${1:value})$0"
+    ],
+    "description": "Determines whether the passed value is a finite number"
+  },
+  "parseInt": {
+    "prefix": [
+      "parseInt"
+    ],
+    "body": [
+      "parseInt(${1:str}, ${2:10})$0"
+    ],
+    "description": "Parses a string argument and returns an integer of the specified radix"
+  },
+  "parseFloat": {
+    "prefix": [
+      "parseFloat"
+    ],
+    "body": [
+      "parseFloat(${1:str})$0"
+    ],
+    "description": "Parses an argument and returns a floating point number"
   }
 }
