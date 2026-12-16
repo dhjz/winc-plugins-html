@@ -1,0 +1,23 @@
+# 任意分支有更新（push 事件）时，把该分支同步推送到 GitHub 镜像仓库。
+# tag_push 不触发，只在分支更新时同步。
+"**":
+  push:
+    - name: sync to github
+      # 引用密钥仓库文件，提供 GITHUB_USER / GITHUB_TOKEN
+      imports:
+        - https://cnb.cool/dhjzz/pwd/-/blob/main/env.yml
+      stages:
+        - name: sync $CNB_BRANCH to github
+          script: |
+            set -e
+            branch="$CNB_BRANCH"
+            # 浅克隆时先补全历史，否则推送到远端会被拒绝（shallow update not allowed）
+            git fetch --unshallow origin "+refs/heads/${branch}:refs/remotes/origin/${branch}" 2>/dev/null \
+              || git fetch origin "+refs/heads/${branch}:refs/remotes/origin/${branch}"
+            # 凭据走临时 credential store，避免 token 出现在命令行与日志里
+            cred_file=$(mktemp)
+            printf 'https://%s:%s@github.com\n' "$GITHUB_USER" "$GITHUB_TOKEN" > "$cred_file"
+            trap 'rm -f "$cred_file"' EXIT
+            git -c credential.helper="store --file=$cred_file" \
+              push https://github.com/dhjz/winc-plugins-html.git \
+              "refs/remotes/origin/${branch}:refs/heads/${branch}" --force
