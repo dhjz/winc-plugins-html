@@ -277,6 +277,17 @@
     ],
     "description": "Queues a function to be called during a browser's idle periods"
   },
+  "setTimeout": {
+    "prefix": [
+      "setTimeout"
+    ],
+    "body": [
+      "const ${1:timer} = setTimeout(() => {",
+      "\t$0",
+      "}, ${2:1000})"
+    ],
+    "description": "Sets a timer which executes a function once the timer expires"
+  },
   "setInterval": {
     "prefix": [
       "setInterval"
