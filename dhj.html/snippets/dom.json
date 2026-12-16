@@ -1,0 +1,581 @@
+{
+  "document.querySelector": {
+    "prefix": [
+      "document.querySelector"
+    ],
+    "body": [
+      "document.querySelector('${1:selector}')$0"
+    ],
+    "description": "Returns the first Element matching the specified selector"
+  },
+  "document.querySelectorAll": {
+    "prefix": [
+      "document.querySelectorAll"
+    ],
+    "body": [
+      "document.querySelectorAll('${1:selector}')$0"
+    ],
+    "description": "Returns a NodeList of all Elements matching the specified selector"
+  },
+  "document.getElementById": {
+    "prefix": [
+      "document.getElementById"
+    ],
+    "body": [
+      "document.getElementById('${1:id}')$0"
+    ],
+    "description": "Returns an Element object representing the element whose id matches the specified string"
+  },
+  "document.getElementsByClassName": {
+    "prefix": [
+      "document.getElementsByClassName"
+    ],
+    "body": [
+      "document.getElementsByClassName('${1:className}')$0"
+    ],
+    "description": "Returns an HTMLCollection of all child elements with the given class name(s)"
+  },
+  "document.getElementsByTagName": {
+    "prefix": [
+      "document.getElementsByTagName"
+    ],
+    "body": [
+      "document.getElementsByTagName('${1:tagName}')$0"
+    ],
+    "description": "Returns an HTMLCollection of elements with the given tag name"
+  },
+  "document.createElement": {
+    "prefix": [
+      "document.createElement"
+    ],
+    "body": [
+      "document.createElement('${1:div}')$0"
+    ],
+    "description": "Creates the HTML element specified by tagName"
+  },
+  "document.createElementNS": {
+    "prefix": [
+      "document.createElementNS"
+    ],
+    "body": [
+      "document.createElementNS('${1:http://www.w3.org/2000/svg}', '${2:svg}')$0"
+    ],
+    "description": "Creates an element with the specified namespace URI and qualified name"
+  },
+  "document.createTextNode": {
+    "prefix": [
+      "document.createTextNode"
+    ],
+    "body": [
+      "document.createTextNode('${1:text}')$0"
+    ],
+    "description": "Creates a new Text node"
+  },
+  "document.createDocumentFragment": {
+    "prefix": [
+      "document.createDocumentFragment"
+    ],
+    "body": [
+      "document.createDocumentFragment()$0"
+    ],
+    "description": "Creates a new empty DocumentFragment"
+  },
+  "document.addEventListener": {
+    "prefix": [
+      "document.addEventListener"
+    ],
+    "body": [
+      "document.addEventListener('${1:DOMContentLoaded}', (${2:event}) => {",
+      "\t$0",
+      "})"
+    ],
+    "description": "Attaches an event handler to the document"
+  },
+  "document.removeEventListener": {
+    "prefix": [
+      "document.removeEventListener"
+    ],
+    "body": [
+      "document.removeEventListener('${1:event}', ${2:handler})$0"
+    ],
+    "description": "Removes an event listener previously registered on the document"
+  },
+  "document.body": {
+    "prefix": [
+      "document.body"
+    ],
+    "body": [
+      "document.body$0"
+    ],
+    "description": "Returns the <body> or <frameset> node of the current document"
+  },
+  "document.head": {
+    "prefix": [
+      "document.head"
+    ],
+    "body": [
+      "document.head$0"
+    ],
+    "description": "Returns the <head> element of the current document"
+  },
+  "document.documentElement": {
+    "prefix": [
+      "document.documentElement"
+    ],
+    "body": [
+      "document.documentElement$0"
+    ],
+    "description": "Returns the root Element of the document (<html>)"
+  },
+  "document.activeElement": {
+    "prefix": [
+      "document.activeElement"
+    ],
+    "body": [
+      "document.activeElement$0"
+    ],
+    "description": "Returns the Element within the DOM that currently has focus"
+  },
+  "document.title": {
+    "prefix": [
+      "document.title"
+    ],
+    "body": [
+      "document.title = '${1:Title}'$0"
+    ],
+    "description": "Gets or sets the current title of the document"
+  },
+  "document.cookie": {
+    "prefix": [
+      "document.cookie"
+    ],
+    "body": [
+      "document.cookie$0"
+    ],
+    "description": "Gets and sets the cookies associated with the current document"
+  },
+  "window.addEventListener": {
+    "prefix": [
+      "window.addEventListener"
+    ],
+    "body": [
+      "window.addEventListener('${1:resize}', (${2:event}) => {",
+      "\t$0",
+      "})"
+    ],
+    "description": "Attaches an event handler to the window"
+  },
+  "window.removeEventListener": {
+    "prefix": [
+      "window.removeEventListener"
+    ],
+    "body": [
+      "window.removeEventListener('${1:resize}', ${2:handler})$0"
+    ],
+    "description": "Removes an event listener from the window"
+  },
+  "window.getComputedStyle": {
+    "prefix": [
+      "window.getComputedStyle"
+    ],
+    "body": [
+      "window.getComputedStyle(${1:element})$0"
+    ],
+    "description": "Returns an object containing the values of all CSS properties of an element"
+  },
+  "window.matchMedia": {
+    "prefix": [
+      "window.matchMedia"
+    ],
+    "body": [
+      "window.matchMedia('${1:(max-width: 768px)}')$0"
+    ],
+    "description": "Returns a MediaQueryList object representing the specified media query"
+  },
+  "window.open": {
+    "prefix": [
+      "window.open"
+    ],
+    "body": [
+      "window.open('${1:url}', '${2:_blank}')$0"
+    ],
+    "description": "Loads a specified resource into a new or existing browsing context"
+  },
+  "window.scrollTo": {
+    "prefix": [
+      "window.scrollTo"
+    ],
+    "body": [
+      "window.scrollTo({ top: ${1:0}, behavior: '${2|smooth,auto,instant|}' })$0"
+    ],
+    "description": "Scrolls to a particular set of coordinates in the document"
+  },
+  "window.location.href": {
+    "prefix": [
+      "window.location.href"
+    ],
+    "body": [
+      "window.location.href$0"
+    ],
+    "description": "Gets or sets the entire URL of the current page"
+  },
+  "window.location.reload": {
+    "prefix": [
+      "window.location.reload"
+    ],
+    "body": [
+      "window.location.reload()$0"
+    ],
+    "description": "Reloads the current URL"
+  },
+  "window.history.pushState": {
+    "prefix": [
+      "window.history.pushState"
+    ],
+    "body": [
+      "window.history.pushState(${1:{}}, '${2}', '${3:/path}')$0"
+    ],
+    "description": "Adds an entry to the browser's session history stack"
+  },
+  "window.history.replaceState": {
+    "prefix": [
+      "window.history.replaceState"
+    ],
+    "body": [
+      "window.history.replaceState(${1:{}}, '${2}', '${3:/path}')$0"
+    ],
+    "description": "Modifies the current history entry"
+  },
+  "requestAnimationFrame": {
+    "prefix": [
+      "requestAnimationFrame"
+    ],
+    "body": [
+      "requestAnimationFrame((${1:timestamp}) => {",
+      "\t$0",
+      "})"
+    ],
+    "description": "Schedules a callback to run before the next repaint"
+  },
+  "cancelAnimationFrame": {
+    "prefix": [
+      "cancelAnimationFrame"
+    ],
+    "body": [
+      "cancelAnimationFrame(${1:id})$0"
+    ],
+    "description": "Cancels an animation frame request previously scheduled"
+  },
+  "requestIdleCallback": {
+    "prefix": [
+      "requestIdleCallback"
+    ],
+    "body": [
+      "requestIdleCallback((${1:deadline}) => {",
+      "\t$0",
+      "})"
+    ],
+    "description": "Queues a function to be called during a browser's idle periods"
+  },
+  "setInterval": {
+    "prefix": [
+      "setInterval"
+    ],
+    "body": [
+      "const ${1:timer} = setInterval(() => {",
+      "\t$0",
+      "}, ${2:1000})"
+    ],
+    "description": "Repeatedly calls a function with a fixed time delay between each call"
+  },
+  "clearInterval": {
+    "prefix": [
+      "clearInterval"
+    ],
+    "body": [
+      "clearInterval(${1:timer})$0"
+    ],
+    "description": "Cancels a timed, repeating action established by setInterval"
+  },
+  "clearTimeout": {
+    "prefix": [
+      "clearTimeout"
+    ],
+    "body": [
+      "clearTimeout(${1:timer})$0"
+    ],
+    "description": "Cancels a timeout previously established by setTimeout"
+  },
+  "localStorage.getItem": {
+    "prefix": [
+      "localStorage.getItem"
+    ],
+    "body": [
+      "localStorage.getItem('${1:key}')$0"
+    ],
+    "description": "Returns the key's value from localStorage"
+  },
+  "localStorage.setItem": {
+    "prefix": [
+      "localStorage.setItem"
+    ],
+    "body": [
+      "localStorage.setItem('${1:key}', ${2:value})$0"
+    ],
+    "description": "Adds or updates a key/value pair in localStorage"
+  },
+  "localStorage.removeItem": {
+    "prefix": [
+      "localStorage.removeItem"
+    ],
+    "body": [
+      "localStorage.removeItem('${1:key}')$0"
+    ],
+    "description": "Removes the key from localStorage"
+  },
+  "localStorage.clear": {
+    "prefix": [
+      "localStorage.clear"
+    ],
+    "body": [
+      "localStorage.clear()$0"
+    ],
+    "description": "Clears all keys out of localStorage"
+  },
+  "sessionStorage.getItem": {
+    "prefix": [
+      "sessionStorage.getItem"
+    ],
+    "body": [
+      "sessionStorage.getItem('${1:key}')$0"
+    ],
+    "description": "Returns the key's value from sessionStorage"
+  },
+  "sessionStorage.setItem": {
+    "prefix": [
+      "sessionStorage.setItem"
+    ],
+    "body": [
+      "sessionStorage.setItem('${1:key}', ${2:value})$0"
+    ],
+    "description": "Adds or updates a key/value pair in sessionStorage"
+  },
+  "sessionStorage.removeItem": {
+    "prefix": [
+      "sessionStorage.removeItem"
+    ],
+    "body": [
+      "sessionStorage.removeItem('${1:key}')$0"
+    ],
+    "description": "Removes the key from sessionStorage"
+  },
+  "sessionStorage.clear": {
+    "prefix": [
+      "sessionStorage.clear"
+    ],
+    "body": [
+      "sessionStorage.clear()$0"
+    ],
+    "description": "Clears all keys out of sessionStorage"
+  },
+  "navigator.clipboard.writeText": {
+    "prefix": [
+      "navigator.clipboard.writeText"
+    ],
+    "body": [
+      "await navigator.clipboard.writeText(${1:text})$0"
+    ],
+    "description": "Writes the specified text string to the system clipboard"
+  },
+  "navigator.clipboard.readText": {
+    "prefix": [
+      "navigator.clipboard.readText"
+    ],
+    "body": [
+      "const ${1:text} = await navigator.clipboard.readText()$0"
+    ],
+    "description": "Reads text from the system clipboard"
+  },
+  "URLSearchParams": {
+    "prefix": [
+      "URLSearchParams"
+    ],
+    "body": [
+      "new URLSearchParams(${1:window.location.search})$0"
+    ],
+    "description": "Creates a URLSearchParams object to work with URL query strings"
+  },
+  "new URL": {
+    "prefix": [
+      "new URL"
+    ],
+    "body": [
+      "new URL(${1:url}, ${2:window.location.origin})$0"
+    ],
+    "description": "Creates a new URL object"
+  },
+  "new FormData": {
+    "prefix": [
+      "new FormData"
+    ],
+    "body": [
+      "new FormData(${1:formElement})$0"
+    ],
+    "description": "Creates a new FormData object"
+  },
+  "new AbortController": {
+    "prefix": [
+      "new AbortController"
+    ],
+    "body": [
+      "const ${1:controller} = new AbortController()",
+      "const { signal } = ${1:controller}$0"
+    ],
+    "description": "Creates a new AbortController instance to abort fetch or events"
+  },
+  "new CustomEvent": {
+    "prefix": [
+      "new CustomEvent"
+    ],
+    "body": [
+      "new CustomEvent('${1:eventName}', { detail: ${2:{}} })$0"
+    ],
+    "description": "Creates a new CustomEvent with optional detail payload"
+  },
+  "new IntersectionObserver": {
+    "prefix": [
+      "new IntersectionObserver"
+    ],
+    "body": [
+      "const ${1:observer} = new IntersectionObserver((entries) => {",
+      "\tfor (const entry of entries) {",
+      "\t\tif (entry.isIntersecting) {",
+      "\t\t\t$0",
+      "\t\t}",
+      "\t}",
+      "}, { threshold: ${2:0.1} })"
+    ],
+    "description": "Creates an IntersectionObserver to observe element visibility"
+  },
+  "new MutationObserver": {
+    "prefix": [
+      "new MutationObserver"
+    ],
+    "body": [
+      "const ${1:observer} = new MutationObserver((mutations) => {",
+      "\t$0",
+      "})"
+    ],
+    "description": "Creates a MutationObserver to watch for DOM tree changes"
+  },
+  "new ResizeObserver": {
+    "prefix": [
+      "new ResizeObserver"
+    ],
+    "body": [
+      "const ${1:observer} = new ResizeObserver((entries) => {",
+      "\t$0",
+      "})"
+    ],
+    "description": "Creates a ResizeObserver to observe element size changes"
+  },
+  "console.error": {
+    "prefix": [
+      "console.error"
+    ],
+    "body": [
+      "console.error(${1})$0"
+    ],
+    "description": "Outputs an error message to the console"
+  },
+  "console.warn": {
+    "prefix": [
+      "console.warn"
+    ],
+    "body": [
+      "console.warn(${1})$0"
+    ],
+    "description": "Outputs a warning message to the console"
+  },
+  "console.table": {
+    "prefix": [
+      "console.table"
+    ],
+    "body": [
+      "console.table(${1:data})$0"
+    ],
+    "description": "Displays tabular data as a table in the console"
+  },
+  "JSON.parse": {
+    "prefix": [
+      "JSON.parse"
+    ],
+    "body": [
+      "JSON.parse(${1:text})$0"
+    ],
+    "description": "Parses a JSON string into a JavaScript value"
+  },
+  "JSON.stringify": {
+    "prefix": [
+      "JSON.stringify"
+    ],
+    "body": [
+      "JSON.stringify(${1:value}${2:, null, 2})$0"
+    ],
+    "description": "Converts a JavaScript value to a JSON string"
+  },
+  "Object.keys": {
+    "prefix": [
+      "Object.keys"
+    ],
+    "body": [
+      "Object.keys(${1:obj})$0"
+    ],
+    "description": "Returns an array of a given object's own enumerable property names"
+  },
+  "Object.values": {
+    "prefix": [
+      "Object.values"
+    ],
+    "body": [
+      "Object.values(${1:obj})$0"
+    ],
+    "description": "Returns an array of a given object's own enumerable property values"
+  },
+  "Object.entries": {
+    "prefix": [
+      "Object.entries"
+    ],
+    "body": [
+      "Object.entries(${1:obj})$0"
+    ],
+    "description": "Returns an array of a given object's own enumerable key-value pairs"
+  },
+  "Object.assign": {
+    "prefix": [
+      "Object.assign"
+    ],
+    "body": [
+      "Object.assign(${1:{}}, ${2:source})$0"
+    ],
+    "description": "Copies all enumerable own properties from source objects to a target object"
+  },
+  "Array.from": {
+    "prefix": [
+      "Array.from"
+    ],
+    "body": [
+      "Array.from(${1:iterable})$0"
+    ],
+    "description": "Creates a new Array instance from an iterable or array-like object"
+  },
+  "Array.isArray": {
+    "prefix": [
+      "Array.isArray"
+    ],
+    "body": [
+      "Array.isArray(${1:value})$0"
+    ],
+    "description": "Determines whether the passed value is an Array"
+  }
+}
