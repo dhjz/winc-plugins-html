@@ -1,0 +1,14 @@
+{
+  "plugin.name": "在终端打开XX",
+  "plugin.description": "在项目、文件、目录与编辑区的右键菜单中添加「在终端打开 OpenCode」与「在终端打开 Codex」，在项目目录或所选目录启动对应的命令行工具；可在插件设置中配置命令名或路径。",
+  "setting.opencodeCommand.title": "OpenCode 命令",
+  "setting.opencodeCommand.description": "启动 OpenCode 的命令名或完整路径，例如 opencode、opencode.cmd 或 C:\\Tools\\opencode.exe。留空时使用 opencode，在 PATH 中查找。",
+  "setting.codexCommand.title": "Codex 命令",
+  "setting.codexCommand.description": "启动 Codex 的命令名或完整路径，例如 codex、codex.cmd 或 C:\\Tools\\codex.exe。留空时使用 codex，在 PATH 中查找。",
+  "command.openOpencode": "OpenCode：在终端中打开项目",
+  "command.openOpencodeFolder": "OpenCode：在终端中打开所选目录",
+  "command.openCodex": "Codex：在终端中打开项目",
+  "command.openCodexFolder": "Codex：在终端中打开所选目录",
+  "menu.openOpencode": "在终端打开 OpenCode",
+  "menu.openCodex": "在终端打开 Codex"
+}

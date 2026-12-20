@@ -1,0 +1,14 @@
+{
+  "plugin.name": "Open XX in Terminal",
+  "plugin.description": "Adds \"Open OpenCode in Terminal\" and \"Open Codex in Terminal\" to the project, file, folder and editor context menus to start the matching CLI tool in the project folder or the selected folder. The command name or path is configurable in the plugin settings.",
+  "setting.opencodeCommand.title": "OpenCode command",
+  "setting.opencodeCommand.description": "Command name or full path used to start OpenCode, such as opencode, opencode.cmd or C:\\Tools\\opencode.exe. Leave empty to use opencode, looked up in PATH.",
+  "setting.codexCommand.title": "Codex command",
+  "setting.codexCommand.description": "Command name or full path used to start Codex, such as codex, codex.cmd or C:\\Tools\\codex.exe. Leave empty to use codex, looked up in PATH.",
+  "command.openOpencode": "OpenCode: Open Project in Terminal",
+  "command.openOpencodeFolder": "OpenCode: Open Folder in Terminal",
+  "command.openCodex": "Codex: Open Project in Terminal",
+  "command.openCodexFolder": "Codex: Open Folder in Terminal",
+  "menu.openOpencode": "Open OpenCode in Terminal",
+  "menu.openCodex": "Open Codex in Terminal"
+}

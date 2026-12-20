@@ -1,0 +1,180 @@
+{
+  "$schema": "https://winc.si/schema/plugin.schema.json",
+  "id": "dhj.menu",
+  "name": "%plugin.name%",
+  "description": "%plugin.description%",
+  "version": "0.1.0",
+  "winc": ">=0.3.601",
+  "permissions": [
+    { "kind": "process", "command": "sh" },
+    { "kind": "process", "command": "powershell" }
+  ],
+  "contributes": {
+    "settings": [
+      {
+        "key": "opencodeCommand",
+        "title": "%setting.opencodeCommand.title%",
+        "description": "%setting.opencodeCommand.description%",
+        "type": "string",
+        "default": "",
+        "placeholder": "opencode"
+      },
+      {
+        "key": "codexCommand",
+        "title": "%setting.codexCommand.title%",
+        "description": "%setting.codexCommand.description%",
+        "type": "string",
+        "default": "",
+        "placeholder": "codex"
+      }
+    ],
+    "commands": [
+      {
+        "id": "open-opencode",
+        "title": "%command.openOpencode%",
+        "shell": false,
+        "command": { "default": "sh", "windows": "powershell" },
+        "args": {
+          "default": [
+            "-c",
+            "exe=$1\n[ -n \"$exe\" ] || exe=opencode\ncase $exe in \"~/\"*) exe=$HOME/${exe#\"~/\"} ;; esac\nif ! command -v \"$exe\" >/dev/null 2>&1; then\n  echo \"OpenCode was not found: $exe. Install it or set the command in the dhj.menu plugin settings.\" >&2\n  exit 127\nfi\nexec \"$exe\"",
+            "sh",
+            "${setting:opencodeCommand}"
+          ],
+          "windows": [
+            "-NoProfile",
+            "-Command",
+            "$exe = $env:PLUGIN_OPENCODE; if (-not $exe) { $exe = 'opencode' }; if ($exe.StartsWith('~/') -or $exe.StartsWith('~\\')) { $exe = Join-Path $HOME $exe.Substring(2) }; $cmd = Get-Command -Name $exe -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1; if (-not $cmd) { $cmd = Get-Command -Name $exe -ErrorAction SilentlyContinue | Select-Object -First 1 }; if (-not $cmd) { [Console]::Error.WriteLine('OpenCode was not found: ' + $exe + '. Install it or set the command in the dhj.menu plugin settings.'); exit 127 }; & $cmd.Source; exit $LASTEXITCODE"
+          ]
+        },
+        "env": {
+          "default": {},
+          "windows": {
+            "PLUGIN_OPENCODE": "${setting:opencodeCommand}"
+          }
+        },
+        "cwd": "${project:root}",
+        "in": "terminal",
+        "save": "none",
+        "when": { "remote": false }
+      },
+      {
+        "id": "open-opencode-folder",
+        "title": "%command.openOpencodeFolder%",
+        "shell": false,
+        "command": { "default": "sh", "windows": "powershell" },
+        "args": {
+          "default": [
+            "-c",
+            "exe=$1\n[ -n \"$exe\" ] || exe=opencode\ncase $exe in \"~/\"*) exe=$HOME/${exe#\"~/\"} ;; esac\nif ! command -v \"$exe\" >/dev/null 2>&1; then\n  echo \"OpenCode was not found: $exe. Install it or set the command in the dhj.menu plugin settings.\" >&2\n  exit 127\nfi\nexec \"$exe\"",
+            "sh",
+            "${setting:opencodeCommand}"
+          ],
+          "windows": [
+            "-NoProfile",
+            "-Command",
+            "$exe = $env:PLUGIN_OPENCODE; if (-not $exe) { $exe = 'opencode' }; if ($exe.StartsWith('~/') -or $exe.StartsWith('~\\')) { $exe = Join-Path $HOME $exe.Substring(2) }; $cmd = Get-Command -Name $exe -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1; if (-not $cmd) { $cmd = Get-Command -Name $exe -ErrorAction SilentlyContinue | Select-Object -First 1 }; if (-not $cmd) { [Console]::Error.WriteLine('OpenCode was not found: ' + $exe + '. Install it or set the command in the dhj.menu plugin settings.'); exit 127 }; & $cmd.Source; exit $LASTEXITCODE"
+          ]
+        },
+        "env": {
+          "default": {},
+          "windows": {
+            "PLUGIN_OPENCODE": "${setting:opencodeCommand}"
+          }
+        },
+        "cwd": "${file:dir}",
+        "in": "terminal",
+        "save": "none",
+        "when": { "remote": false }
+      },
+      {
+        "id": "open-codex",
+        "title": "%command.openCodex%",
+        "shell": false,
+        "command": { "default": "sh", "windows": "powershell" },
+        "args": {
+          "default": [
+            "-c",
+            "exe=$1\n[ -n \"$exe\" ] || exe=codex\ncase $exe in \"~/\"*) exe=$HOME/${exe#\"~/\"} ;; esac\nif ! command -v \"$exe\" >/dev/null 2>&1; then\n  echo \"Codex was not found: $exe. Install it or set the command in the dhj.menu plugin settings.\" >&2\n  exit 127\nfi\nexec \"$exe\"",
+            "sh",
+            "${setting:codexCommand}"
+          ],
+          "windows": [
+            "-NoProfile",
+            "-Command",
+            "$exe = $env:PLUGIN_CODEX; if (-not $exe) { $exe = 'codex' }; if ($exe.StartsWith('~/') -or $exe.StartsWith('~\\')) { $exe = Join-Path $HOME $exe.Substring(2) }; $cmd = Get-Command -Name $exe -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1; if (-not $cmd) { $cmd = Get-Command -Name $exe -ErrorAction SilentlyContinue | Select-Object -First 1 }; if (-not $cmd) { [Console]::Error.WriteLine('Codex was not found: ' + $exe + '. Install it or set the command in the dhj.menu plugin settings.'); exit 127 }; & $cmd.Source; exit $LASTEXITCODE"
+          ]
+        },
+        "env": {
+          "default": {},
+          "windows": {
+            "PLUGIN_CODEX": "${setting:codexCommand}"
+          }
+        },
+        "cwd": "${project:root}",
+        "in": "terminal",
+        "save": "none",
+        "when": { "remote": false }
+      },
+      {
+        "id": "open-codex-folder",
+        "title": "%command.openCodexFolder%",
+        "shell": false,
+        "command": { "default": "sh", "windows": "powershell" },
+        "args": {
+          "default": [
+            "-c",
+            "exe=$1\n[ -n \"$exe\" ] || exe=codex\ncase $exe in \"~/\"*) exe=$HOME/${exe#\"~/\"} ;; esac\nif ! command -v \"$exe\" >/dev/null 2>&1; then\n  echo \"Codex was not found: $exe. Install it or set the command in the dhj.menu plugin settings.\" >&2\n  exit 127\nfi\nexec \"$exe\"",
+            "sh",
+            "${setting:codexCommand}"
+          ],
+          "windows": [
+            "-NoProfile",
+            "-Command",
+            "$exe = $env:PLUGIN_CODEX; if (-not $exe) { $exe = 'codex' }; if ($exe.StartsWith('~/') -or $exe.StartsWith('~\\')) { $exe = Join-Path $HOME $exe.Substring(2) }; $cmd = Get-Command -Name $exe -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1; if (-not $cmd) { $cmd = Get-Command -Name $exe -ErrorAction SilentlyContinue | Select-Object -First 1 }; if (-not $cmd) { [Console]::Error.WriteLine('Codex was not found: ' + $exe + '. Install it or set the command in the dhj.menu plugin settings.'); exit 127 }; & $cmd.Source; exit $LASTEXITCODE"
+          ]
+        },
+        "env": {
+          "default": {},
+          "windows": {
+            "PLUGIN_CODEX": "${setting:codexCommand}"
+          }
+        },
+        "cwd": "${file:dir}",
+        "in": "terminal",
+        "save": "none",
+        "when": { "remote": false }
+      }
+    ],
+    "menus": [
+      {
+        "command": "dhj.menu.open-opencode",
+        "where": ["project", "file", "editor"],
+        "title": "%menu.openOpencode%",
+        "icon": "winc:terminal",
+        "when": { "remote": false }
+      },
+      {
+        "command": "dhj.menu.open-opencode-folder",
+        "where": ["folder"],
+        "title": "%menu.openOpencode%",
+        "icon": "winc:terminal",
+        "when": { "remote": false }
+      },
+      {
+        "command": "dhj.menu.open-codex",
+        "where": ["project", "file", "editor"],
+        "title": "%menu.openCodex%",
+        "icon": "winc:terminal",
+        "when": { "remote": false }
+      },
+      {
+        "command": "dhj.menu.open-codex-folder",
+        "where": ["folder"],
+        "title": "%menu.openCodex%",
+        "icon": "winc:terminal",
+        "when": { "remote": false }
+      }
+    ]
+  }
+}

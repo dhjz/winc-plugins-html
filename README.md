@@ -6,12 +6,17 @@
 
 ```
 .
-└── dhj.html/          # HTML、Vue 与 CSS/SCSS/Less 代码片段（id: dhj.html）
+├── dhj.html/          # HTML、Vue 与 CSS/SCSS/Less 代码片段（id: dhj.html）
+│   ├── plugin.json
+│   ├── OVERVIEW.md    # 插件详细说明（英文 + 中文）
+│   ├── CHANGELOG.md
+│   ├── locales/       # en-US.json / zh-CN.json
+│   └── snippets/      # css / document / dom / emmet / html / javascript
+└── dhj.menu/          # 在终端打开XX（id: dhj.menu）
     ├── plugin.json
     ├── OVERVIEW.md    # 插件详细说明（英文 + 中文）
     ├── CHANGELOG.md
-    ├── locales/       # en-US.json / zh-CN.json
-    └── snippets/      # css / document / dom / emmet / html / javascript
+    └── locales/       # en-US.json / zh-CN.json
 ```
 
 ## 插件一览
@@ -42,6 +47,12 @@
 
 插件的完整命令、设置、所需程序与已知限制见 `OVERVIEW.md`（中英双语）；版本变更见 `CHANGELOG.md`。
 
+### dhj.menu — 在终端打开XX
+
+版本 0.1.0，要求 Winc `>=0.3.601`，需在「设置 → 模块」中开启终端模块，并批准 `sh` / `powershell` 进程权限。
+
+在项目名、文件、目录与编辑区的右键菜单中添加「在终端打开 OpenCode」与「在终端打开 Codex」，点击后在 Winc 终端标签中启动对应命令行工具：目录右键在所选目录中启动，其他入口在项目根目录启动。命令名或路径分别在插件设置 `opencodeCommand`、`codexCommand` 中配置：留空使用 `opencode` / `codex`（在 `PATH` 中查找），也可填写 `opencode.cmd` 或完整路径。仅本地项目可用；添加其他工具的方式见 `OVERVIEW.md`。
+
 ## 安装与使用
 
 1. 安装 Winc（见 [winc.si](https://winc.si)），确认版本满足插件的 `winc` 字段要求。
@@ -52,7 +63,7 @@
    ```
 
 3. 在 Winc 中打开 **Settings → Plugins**，选择 **Add plugin → Choose ZIP Archive**，指向打包后的单个插件目录（例如 `dhj.html` 压缩成的 zip）；也可将插件目录注册为本地开发插件，改动即时生效。
-4. 启用插件（`dhj.html` 无需批准任何程序）。
+4. 启用插件（`dhj.html` 无需批准任何程序；`dhj.menu` 需批准 `sh` / `powershell`）。
 5. 在对应语言的文档中输入片段前缀，从补全列表中选择，或在命令面板中使用「插入代码片段」。
 
 ## 开发
